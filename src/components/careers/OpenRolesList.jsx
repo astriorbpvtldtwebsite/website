@@ -16,9 +16,8 @@ import SpotlightCard from '../SpotlightCard';
 import { jobRoles } from '../../data/careersData';
 
 const categories = [
-  { id: 'all', label: 'All Roles (4)' },
+  { id: 'all', label: `All Roles (${jobRoles.length})` },
   { id: 'engineering', label: 'Engineering' },
-  { id: 'hardware', label: 'Hardware R&D' },
   { id: 'health', label: 'HealthTech Research' },
   { id: 'growth', label: 'Growth & Community' },
 ];

@@ -1,11 +1,11 @@
 import React from 'react';
 import {
+  Watch,
   Layers,
   Sparkles,
   Activity,
   Kanban,
   Eye,
-  Cpu,
   ShieldCheck,
 } from 'lucide-react';
 import { products } from '../../data/productsData';
@@ -35,14 +35,14 @@ const matrixData = [
   },
   {
     id: 'row',
-    name: 'Project ROW',
-    domain: 'Ergonomic IoT & Wearables',
-    formFactor: 'Smart Wearable + App',
-    runtime: 'Espressif ESP32 (C++) + Flutter',
-    persistence: 'On-Chip Flash + 6-Axis IMU Fusion',
-    offline: '100% Autonomous Biomechanical Tracking',
-    status: 'Hardware Prototype v2 (Calibration)',
-    statusType: 'hardware',
+    name: 'Ride On Watch',
+    domain: 'Mobility & Rider Tools',
+    formFactor: 'Android App + Any Smartwatch',
+    runtime: 'Flutter / Dart + Native Kotlin',
+    persistence: 'On-Device Only (No Account, No Server)',
+    offline: 'Directions Work Without Mobile Data',
+    status: 'v1.0.0 Finished • Open Source Soon',
+    statusType: 'released',
   },
   {
     id: 'docco',
@@ -85,10 +85,10 @@ const ArchitectureMatrix = ({ onSelectProduct }) => {
             {text}
           </span>
         );
-      case 'hardware':
+      case 'released':
         return (
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-bold bg-ocean/20 text-laser-cyan border border-ocean/35">
-            <Cpu size={11} />
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-bold bg-lime-500/15 dark:text-lime-300 text-lime-800 border border-lime-500/30">
+            <Watch size={11} />
             {text}
           </span>
         );

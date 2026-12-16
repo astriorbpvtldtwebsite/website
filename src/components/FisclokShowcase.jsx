@@ -148,7 +148,7 @@ const FisclokShowcase = () => {
                     <feature.Icon className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-light-text dark:text-white mb-1 text-sm md:text-base">{feature.title}</h4>
+                    <h3 className="font-semibold text-light-text dark:text-white mb-1 text-sm md:text-base">{feature.title}</h3>
                     <p className="text-xs md:text-sm text-light-subtext dark:text-gray-400 leading-relaxed">{feature.description}</p>
                   </div>
                 </div>

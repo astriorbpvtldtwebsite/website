@@ -9,7 +9,7 @@ const Hero = () => {
   const { openProjectModal } = useProjectModal();
 
   const metrics = [
-    { label: 'Proprietary Products', value: '5 Products', sub: 'Finance, Food, Health, SaaS & IoT' },
+    { label: 'Proprietary Products', value: '5 Products', sub: 'Finance, Food, Health, SaaS & Mobility' },
     { label: 'Engineering Execution', value: '100% In-House', sub: 'Conceived & Built in Kerala' },
     { label: 'Solo Founder Execution', value: '3,000+ Hours', sub: '7 Days/Wk Coding, Research & Networking Since Sept 2025' },
     { label: 'Operating Model', value: 'Multi-Product', sub: 'Zero Client Outsourcing Agency' },
@@ -51,16 +51,16 @@ const Hero = () => {
               <span className="text-citron">
                 Proprietary Digital Products
               </span>{' '}
-              & Smart Hardware.
+              From Kerala.
             </h1>
 
             {/* Technical Sub-Description */}
             <p className="text-xs sm:text-base lg:text-lg dark:text-titanium-200 text-sand-charcoal/80 leading-relaxed max-w-2xl mb-5 sm:mb-8 font-normal">
               <span className="sm:hidden">
-                Independent software and hardware product engineering house founded in Kerala, India. Building proprietary applications and IoT hardware ecosystems across 5 core verticals.
+                Independent software product company founded in Kerala, India. Building our own applications across 5 core verticals.
               </span>
               <span className="hidden sm:inline">
-                AstriOrb is an independent software and hardware product engineering house founded in Kerala, India. We design and build our own multi-domain software applications and IoT hardware ecosystems—solving real societal problems across finance, food tech, healthcare, team productivity, and smart mobility.
+                AstriOrb is an independent software product company founded in Kerala, India. We design and build our own multi-domain applications—solving real societal problems across finance, food tech, healthcare, team productivity, and rider safety.
               </span>
             </p>
 

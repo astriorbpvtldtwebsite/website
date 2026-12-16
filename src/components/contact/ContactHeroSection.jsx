@@ -55,7 +55,7 @@ const ContactHeroSection = () => {
         </h1>
 
         <p className="text-xs sm:text-lg dark:text-titanium-300 text-sand-charcoal/80 max-w-3xl mx-auto leading-relaxed mb-6 sm:mb-8 font-normal">
-          Whether you are an angel syndicate reviewing Tastory’s seed round, a hospital network evaluating DocCo, an embedded hardware collaborator for Project ROW, or an active FISCLOK user — our lines are open.
+          Whether you are an angel syndicate reviewing Tastory’s seed round, a hospital network evaluating DocCo, a rider trying Ride On Watch, or an active FISCLOK user — our lines are open.
         </p>
       </motion.div>
 
@@ -78,9 +78,9 @@ const ContactHeroSection = () => {
                 <Icon className={`w-4 h-4 sm:w-5 sm:h-5 ${item.color}`} />
               </div>
 
-              <h3 className="text-xs sm:text-base font-bold font-mono dark:text-white text-sand-charcoal mb-0.5">
+              <p className="text-xs sm:text-base font-bold font-mono dark:text-white text-sand-charcoal mb-0.5">
                 {item.title}
-              </h3>
+              </p>
               <p className="text-[10px] sm:text-xs font-mono dark:text-titanium-400 text-sand-charcoal/70">
                 {item.detail}
               </p>

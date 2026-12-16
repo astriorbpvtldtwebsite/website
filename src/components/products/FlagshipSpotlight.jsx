@@ -204,9 +204,9 @@ const FlagshipSpotlight = ({ product, onOpenTastoryModal, onOpenBlueprintModal }
                     01
                   </div>
                   <div>
-                    <h5 className="text-xs font-bold font-mono dark:text-white text-sand-charcoal">
+                    <h3 className="text-xs font-bold font-mono dark:text-white text-sand-charcoal">
                       Multi-Dimensional Taste Quantization
-                    </h5>
+                    </h3>
                     <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 leading-relaxed mt-0.5">
                       Extracts 128 continuous sensory weights from recipes (acidity, umami, pungency, sweetness, aroma volatiles) into indexed vector clusters.
                     </p>
@@ -218,9 +218,9 @@ const FlagshipSpotlight = ({ product, onOpenTastoryModal, onOpenBlueprintModal }
                     02
                   </div>
                   <div>
-                    <h5 className="text-xs font-bold font-mono dark:text-white text-sand-charcoal">
+                    <h3 className="text-xs font-bold font-mono dark:text-white text-sand-charcoal">
                       Social Culinary Knowledge Graph
-                    </h5>
+                    </h3>
                     <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 leading-relaxed mt-0.5">
                       Connects user culinary palettes with authentic regional heritage recipes, smart ingredient substitutions, and creator-curated collections.
                     </p>
@@ -232,9 +232,9 @@ const FlagshipSpotlight = ({ product, onOpenTastoryModal, onOpenBlueprintModal }
                     03
                   </div>
                   <div>
-                    <h5 className="text-xs font-bold font-mono dark:text-white text-sand-charcoal">
+                    <h3 className="text-xs font-bold font-mono dark:text-white text-sand-charcoal">
                       Offline-Cached Kitchen Navigation Engine
-                    </h5>
+                    </h3>
                     <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 leading-relaxed mt-0.5">
                       Hands-free step-by-step cooking assistance cached locally on-device for instantaneous execution even in dead-zone kitchens.
                     </p>

@@ -99,9 +99,9 @@ const Careers = () => {
             <SpotlightCard className="p-6 sm:p-7 flex flex-col md:flex-row justify-between items-start md:items-center gap-4" withCorners>
               <div className="space-y-2 max-w-2xl">
                 <div className="flex flex-wrap items-center gap-2.5">
-                  <h4 className="text-lg font-bold text-white font-mono">
+                  <h3 className="text-lg font-bold text-white font-mono">
                     {job.title}
-                  </h4>
+                  </h3>
                   <span className="px-2.5 py-0.5 rounded-full text-xs font-mono font-medium bg-titanium-800 border border-white/10 text-citron">
                     {job.department}
                   </span>

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 import { motion } from 'framer-motion';
 import { Send, ArrowRight, Sparkles } from 'lucide-react';
 import Navbar from '../components/Navbar';
@@ -51,15 +52,13 @@ const CareersPage = () => {
   return (
     <>
       <SEO
-        title="Careers & Squad Initiation | AstriOrb Venture Studio"
-        description="Explore engineering, embedded hardware R&D, clinical healthtech research, and growth roles at AstriOrb Pvt. Ltd. in Kerala, India. Build real proprietary software and smart hardware."
-        url="/careers"
+        {...pageMeta['/careers']}
         schema={jobPostingsSchema}
       />
 
       <Navbar />
 
-      <main className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-16 sm:pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
+      <main id="main-content" className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-16 sm:pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
         {/* Subtle Tech Grid Background */}
         <div className="absolute inset-0 bg-tech-grid opacity-25 pointer-events-none" />
 
@@ -100,7 +99,7 @@ const CareersPage = () => {
               </h3>
 
               <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 max-w-lg mx-auto mb-6 sm:mb-8 leading-relaxed font-normal">
-                If you have delivered impressive personal software projects, open-source repositories, or embedded hardware circuits, pitch yourself directly to our founder.
+                If you have delivered impressive personal software projects, open-source repositories, or shipped side projects, pitch yourself directly to our founder.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-3">

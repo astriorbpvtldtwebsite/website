@@ -22,7 +22,7 @@ const careerMilestones = [
     company: 'AstriOrb Pvt. Ltd.',
     location: 'Kerala, India',
     period: '2025 - Present',
-    desc: 'Conceives, architects, and directly leads engineering for all 5 proprietary software products and custom IoT hardware devices.',
+    desc: 'Conceives, architects, and directly leads engineering for all 5 proprietary software products.',
     icon: Code2,
     color: 'text-citron',
   },
@@ -124,7 +124,11 @@ const LeadershipProfile = () => {
                 />
 
                 <img
-                  src="/founder.png"
+                  src="/founder.webp"
+                  width={720}
+                  height={1080}
+                  loading="lazy"
+                  decoding="async"
                   alt="Mohammed Hashim - Founder & Lead Architect, AstriOrb"
                   className="relative z-10 w-full h-full object-cover object-top select-none"
                   draggable={false}
@@ -222,9 +226,9 @@ const LeadershipProfile = () => {
           <SpotlightCard className="p-4 sm:p-8 h-full flex flex-col justify-between" withCorners>
             <div>
               <div className="flex items-center justify-between mb-4 sm:mb-6 pb-3 sm:pb-4 border-b dark:border-white/10 border-sand-border">
-                <h4 className="text-xs sm:text-base font-bold font-mono dark:text-white text-sand-charcoal uppercase tracking-wider">
+                <h3 className="text-xs sm:text-base font-bold font-mono dark:text-white text-sand-charcoal uppercase tracking-wider">
                   Professional Journey &amp; Experience
-                </h4>
+                </h3>
                 <span className="text-[10px] sm:text-xs font-mono text-citron shrink-0">VERIFIED PEDIGREE</span>
               </div>
 
@@ -238,9 +242,9 @@ const LeadershipProfile = () => {
                       </div>
                       <div className="flex-grow space-y-0.5 sm:space-y-1">
                         <div className="flex flex-wrap items-center justify-between gap-1">
-                          <h5 className="text-xs sm:text-sm font-bold font-mono dark:text-white text-sand-charcoal">
+                          <h4 className="text-xs sm:text-sm font-bold font-mono dark:text-white text-sand-charcoal">
                             {item.role}
-                          </h5>
+                          </h4>
                           <span className="text-[10px] sm:text-[11px] font-mono dark:text-titanium-400 text-sand-charcoal/60">
                             {item.period}
                           </span>

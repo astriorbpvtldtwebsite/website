@@ -17,6 +17,7 @@ import {
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 import SpotlightCard from '../components/SpotlightCard';
 import { blogPosts } from '../data/blogPosts';
 
@@ -27,7 +28,7 @@ const topicTags = [
   'Flutter',
   'React Native',
   'MMKV Encryption',
-  'Embedded IoT',
+  'Android Native',
   'Applied AI',
   'Kerala Startups',
   'Zero-Surveillance',
@@ -123,15 +124,13 @@ const BlogList = () => {
   return (
     <>
       <SEO
-        title="Engineering Dispatches & Founder Logs | AstriOrb"
-        description="First-hand stories, technical architecture breakdowns, and founder lessons from AstriOrb — building an independent venture studio from Kerala."
-        url="/blog"
+        {...pageMeta['/blog']}
         schema={blogListSchema}
       />
 
       <Navbar />
 
-      <main className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-16 sm:pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
+      <main id="main-content" className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-16 sm:pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
         {/* Subtle Tech Grid Background */}
         <div className="absolute inset-0 bg-tech-grid opacity-25 pointer-events-none" />
 
@@ -288,9 +287,9 @@ const BlogList = () => {
             {filteredPosts.length === 0 ? (
               <div className="text-center py-16 dark:bg-titanium-900/40 bg-sand-border/30 rounded-2xl border dark:border-white/5 border-sand-border p-8">
                 <BookOpen className="w-12 h-12 mx-auto dark:text-titanium-500 text-sand-charcoal/40 mb-3" />
-                <h4 className="text-base font-bold font-mono dark:text-white text-sand-charcoal mb-1">
+                <h3 className="text-base font-bold font-mono dark:text-white text-sand-charcoal mb-1">
                   No Dispatches Found
-                </h4>
+                </h3>
                 <p className="text-xs dark:text-titanium-400 text-sand-charcoal/70 mb-4">
                   No articles matched "{searchQuery}" in category "{selectedCategory}".
                 </p>
@@ -340,9 +339,9 @@ const BlogList = () => {
                         </div>
 
                         <Link to={`/blog/${post.slug}`} className="block">
-                          <h4 className="text-base sm:text-xl font-bold font-mono dark:text-white text-sand-charcoal group-hover:text-citron transition-colors leading-snug">
+                          <h3 className="text-base sm:text-xl font-bold font-mono dark:text-white text-sand-charcoal group-hover:text-citron transition-colors leading-snug">
                             {post.title}
-                          </h4>
+                          </h3>
                         </Link>
 
                         <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
@@ -382,9 +381,9 @@ const BlogList = () => {
                     <span>TECHNICAL TAXONOMY</span>
                   </div>
 
-                  <h4 className="text-sm sm:text-base font-bold font-mono dark:text-white text-sand-charcoal mb-1.5 sm:mb-2">
+                  <h3 className="text-sm sm:text-base font-bold font-mono dark:text-white text-sand-charcoal mb-1.5 sm:mb-2">
                     Core Engineering Topics
-                  </h4>
+                  </h3>
                   <p className="text-xs dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed mb-4 sm:mb-6 font-normal">
                     Explore our writings grouped by architectural disciplines, mobile runtimes, and local-first frameworks.
                   </p>
@@ -418,9 +417,9 @@ const BlogList = () => {
                     <span>DIRECT INBOX DISPATCHES</span>
                   </div>
 
-                  <h4 className="text-lg sm:text-2xl font-bold font-mono dark:text-white text-sand-charcoal mb-1.5 sm:mb-2">
+                  <h3 className="text-lg sm:text-2xl font-bold font-mono dark:text-white text-sand-charcoal mb-1.5 sm:mb-2">
                     Subscribe to AstriOrb Dispatches
-                  </h4>
+                  </h3>
                   <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed mb-4 sm:mb-6 font-normal">
                     Zero spam, zero promotional noise. Only genuine architectural deep-dives, software post-mortems, and founder lessons delivered when new dispatches are published.
                   </p>

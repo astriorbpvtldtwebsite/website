@@ -5,17 +5,16 @@ import { ArrowLeft, Shield } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 
 const PrivacyPolicy = () => {
     return (
         <>
             <SEO
-                title="Privacy Policy | AstriOrb"
-                description="Privacy Policy for AstriOrb Pvt. Ltd. outlining how we handle and protect your data."
-                url="/privacy-policy"
+                {...pageMeta['/privacy-policy']}
             />
             <Navbar />
-            <main className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
+            <main id="main-content" className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     {/* Back Link */}
                     <motion.div

@@ -57,7 +57,7 @@ const stats = [
     icon: Layers,
     number: '5',
     label: 'Proprietary Products',
-    detail: 'FinTech, FoodTech, Health, IoT, OS',
+    detail: 'FinTech, FoodTech, Health, Mobility, OS',
     color: 'text-citron',
   },
   {
@@ -110,7 +110,7 @@ const AboutHeroSection = () => {
         </h1>
 
         <p className="text-xs sm:text-base lg:text-lg dark:text-titanium-300 text-sand-charcoal/80 max-w-3xl mx-auto leading-relaxed mb-5 sm:mb-8 font-normal">
-          AstriOrb is an independent product engineering and venture studio founded in 2025 by Mohammed Hashim. We refuse the limitations of outsourcing IT services and single-feature apps. We conceive, research, and engineer our own software ecosystems and smart IoT hardware.
+          AstriOrb is an independent product engineering and venture studio founded in 2025 by Mohammed Hashim. We refuse the limitations of outsourcing IT services and single-feature apps. We conceive, research, and engineer our own software products, end to end.
         </p>
 
         {/* Origin Location Pill */}
@@ -147,9 +147,9 @@ const AboutHeroSection = () => {
                 <AnimatedNumber target={value} suffix={suffix} />
               </div>
 
-              <h4 className="text-xs font-bold font-mono dark:text-titanium-200 text-sand-charcoal mb-0.5">
+              <p className="text-xs font-bold font-mono dark:text-titanium-200 text-sand-charcoal mb-0.5">
                 {stat.label}
-              </h4>
+              </p>
               <p className="text-[11px] font-mono dark:text-titanium-400 text-sand-charcoal/60">
                 {stat.detail}
               </p>

@@ -18,6 +18,16 @@ const getSystemTheme = () => {
   return 'light';
 };
 
+// Reading localStorage throws (SecurityError) when the browser blocks site
+// storage, e.g. Chrome with cookies blocked. Unguarded, that blanked the site.
+const readSavedTheme = () => {
+  try {
+    return window.localStorage.getItem('theme');
+  } catch {
+    return null;
+  }
+};
+
 export const ThemeProvider = ({ children }) => {
   const [theme, setTheme] = useState(() => {
     try {
@@ -108,7 +118,7 @@ export const ThemeProvider = ({ children }) => {
         theme,
         toggleTheme,
         resetToSystemTheme,
-        isSystemTheme: typeof window !== 'undefined' ? !localStorage.getItem('theme') : true,
+        isSystemTheme: !readSavedTheme(),
       }}
     >
       {children}

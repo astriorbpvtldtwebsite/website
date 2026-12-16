@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 import { motion } from 'framer-motion';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
@@ -18,7 +19,7 @@ const ContactPage = () => {
     '@type': 'ContactPage',
     name: 'Contact AstriOrb | Direct Leadership & Institutional Gateway',
     description:
-      'Connect directly with AstriOrb Pvt. Ltd. Reach our leadership team for Tastory seed funding, clinical trials for DocCo, hardware collaboration on Project ROW, or FISCLOK support.',
+      'Connect directly with AstriOrb Pvt. Ltd. Reach our leadership team for Tastory seed funding, clinical partnerships for DocCo, or support for FISCLOK and Ride On Watch.',
     url: 'https://astriorb.com/contact',
     mainEntity: {
       '@type': 'Organization',
@@ -44,15 +45,13 @@ const ContactPage = () => {
   return (
     <>
       <SEO
-        title="Contact AstriOrb | Direct Leadership & Institutional Gateway"
-        description="Connect directly with AstriOrb Pvt. Ltd. Reach our leadership team for Tastory seed funding, clinical trials for DocCo, hardware collaboration on Project ROW, or FISCLOK support."
-        url="/contact"
+        {...pageMeta['/contact']}
         schema={contactSchema}
       />
 
       <Navbar />
 
-      <main className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-16 sm:pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
+      <main id="main-content" className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-16 sm:pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
         {/* Subtle Tech Grid Ambient Background */}
         <div className="absolute inset-0 bg-tech-grid opacity-25 pointer-events-none" />
 

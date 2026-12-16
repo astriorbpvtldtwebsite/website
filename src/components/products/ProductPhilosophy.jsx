@@ -1,5 +1,5 @@
 import React from 'react';
-import { Shield, Zap, Cpu, Code2, CheckCircle2 } from 'lucide-react';
+import { Shield, Zap, Watch, Code2, CheckCircle2 } from 'lucide-react';
 import SpotlightCard from '../SpotlightCard';
 
 const pillars = [
@@ -20,12 +20,12 @@ const pillars = [
       'We avoid clunky web-wrappers for client apps. Using Flutter with native C++ bridges and modern frontends, our runtimes deliver instantaneous responsiveness and battery efficiency.',
   },
   {
-    icon: Cpu,
-    title: 'Physical-Digital Hardware Synergy',
-    tag: 'CONNECTED IOT',
+    icon: Watch,
+    title: 'Works With What You Already Own',
+    tag: 'NO NEW GADGETS',
     color: 'text-laser-cyan',
     description:
-      'We extend digital interfaces into the physical world. In Project ROW, our team designs custom Espressif ESP32 microcontroller firmware, 6-axis IMU sensor fusion algorithms, and low-power BLE ergonomic wearables.',
+      'We build on the devices people already carry. Ride On Watch turns any smartwatch or budget fitness band into a turn-by-turn display for Google Maps, with no extra hardware and no Google API.',
   },
   {
     icon: Code2,
@@ -49,7 +49,7 @@ const ProductPhilosophy = () => {
           How We Build At AstriOrb
         </h2>
         <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 font-normal leading-relaxed">
-          Our products aren't just features bundled together — they represent an uncompromised standard of privacy, native performance, and hardware innovation.
+          Our products aren't just features bundled together — they represent an uncompromised standard of privacy, native performance, and practical everyday design.
         </p>
       </div>
 

@@ -19,7 +19,7 @@ const stats = [
   {
     icon: Zap,
     title: 'Multi-Product Stack',
-    detail: 'Mobile, Cloud, & Embedded IoT',
+    detail: 'Mobile, Cloud & Android Native',
     color: 'text-laser-cyan',
   },
   {
@@ -55,14 +55,14 @@ const CareersHeroSection = () => {
         </h1>
 
         <p className="text-sm sm:text-lg dark:text-titanium-300 text-sand-charcoal/80 max-w-3xl mx-auto leading-relaxed mb-6 sm:mb-8 font-normal">
-          We are assembling an elite product engineering crew in Kerala. If you are passionate about solving authentic societal challenges across mobile apps, fullstack platforms, and connected IoT hardware with high autonomy, you belong here.
+          We are assembling an elite product engineering crew in Kerala. If you are passionate about solving authentic societal challenges across mobile apps, fullstack platforms, and native Android tools with high autonomy, you belong here.
         </p>
 
         {/* Location pill */}
         <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl dark:bg-titanium-900 bg-sand-border/50 border dark:border-white/10 border-sand-border text-[11px] sm:text-xs font-mono dark:text-titanium-300 text-sand-charcoal/80 mb-8 sm:mb-12 whitespace-nowrap">
           <MapPin size={14} className="text-citron shrink-0" />
-          <span className="hidden sm:inline">Remote-First • Physical Hardware Lab in Kerala, India</span>
-          <span className="sm:hidden">Remote-First • Hardware Lab, Kerala</span>
+          <span className="hidden sm:inline">Remote-First • Headquartered in Kerala, India</span>
+          <span className="sm:hidden">Remote-First • Kerala</span>
         </div>
       </motion.div>
 
@@ -85,9 +85,9 @@ const CareersHeroSection = () => {
                 <Icon className={`w-4 h-4 sm:w-5 sm:h-5 ${stat.color}`} />
               </div>
 
-              <h3 className="text-xs sm:text-base font-bold font-mono dark:text-white text-sand-charcoal mb-0.5">
+              <p className="text-xs sm:text-base font-bold font-mono dark:text-white text-sand-charcoal mb-0.5">
                 {stat.title}
-              </h3>
+              </p>
               <p className="text-[10px] sm:text-xs font-mono dark:text-titanium-400 text-sand-charcoal/70">
                 {stat.detail}
               </p>

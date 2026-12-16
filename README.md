@@ -96,6 +96,18 @@ src/
 npm run deploy
 ```
 
+`npm run build` runs `scripts/prerender.mjs` after Vite. It writes one HTML file per route
+(`about.html`, `blog/<slug>.html`, …) with that page's title, description and canonical tag,
+so GitHub Pages answers every URL with HTTP 200 instead of 404. Page metadata lives in
+`src/data/routeMeta.js`. When you add a page, add it to `routeMeta.js`; blog posts are picked up
+from `blogPosts.js` automatically. The build also writes `sitemap.xml` from the same data, so new
+pages are listed without editing it by hand. Each page's `<lastmod>` is `SITE_UPDATED` in
+`routeMeta.js` (or the page's own `lastmod`); blog posts use their date. Bump it when page content
+changes. The build fails if a sitemap URL has no file.
+
+Social share images (1200x630) are in `public/og/`; regenerate them with
+`node scripts/make-og-images.mjs`.
+
 ### Netlify / Vercel
 1. Connect your repository
 2. Build command: `npm run build`

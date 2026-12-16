@@ -64,7 +64,7 @@ const Testimonials = () => {
             <div className="flex items-center mt-auto">
               <img src={testimonial.avatar} alt={testimonial.author} className="w-12 h-12 rounded-full mr-4 border-2 border-cosmic-purple" />
               <div>
-                <h4 className="font-semibold text-light-text dark:text-white">{testimonial.author}</h4>
+                <h3 className="font-semibold text-light-text dark:text-white">{testimonial.author}</h3>
                 <p className="text-sm text-light-subtext dark:text-gray-400">{testimonial.title}</p>
               </div>
             </div>

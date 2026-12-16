@@ -21,7 +21,7 @@ const comparisons = [
   {
     trait: 'Business Model',
     traditional: 'Hourly Developer Billing & Body Leasing',
-    astriorb: 'Scalable Software Ecosystems & Smart Hardware',
+    astriorb: 'Scalable Multi-Product Software Ecosystems',
   },
   {
     trait: 'Engineering Culture',
@@ -84,9 +84,9 @@ const FoundingThesis = () => {
           <div className="flex items-center gap-2.5 pb-3 sm:pb-4 border-b dark:border-white/10 border-sand-border">
             <XCircle className="w-5 h-5 text-rose-400 shrink-0" />
             <div>
-              <h4 className="text-sm sm:text-base font-bold font-mono dark:text-white text-sand-charcoal">
+              <h3 className="text-sm sm:text-base font-bold font-mono dark:text-white text-sand-charcoal">
                 The Traditional IT Outsourcing Model
-              </h4>
+              </h3>
               <span className="text-[11px] sm:text-xs dark:text-titanium-400 text-sand-charcoal/60 font-mono">
                 Commoditized developer leasing & short-term focus
               </span>
@@ -115,9 +115,9 @@ const FoundingThesis = () => {
           <div className="flex items-center gap-2.5 pb-3 sm:pb-4 border-b dark:border-white/10 border-sand-border">
             <CheckCircle2 className="w-5 h-5 text-citron shrink-0" />
             <div>
-              <h4 className="text-sm sm:text-base font-bold font-mono text-citron">
+              <h3 className="text-sm sm:text-base font-bold font-mono text-citron">
                 The AstriOrb Venture Studio Model
-              </h4>
+              </h3>
               <span className="text-[11px] sm:text-xs dark:text-titanium-400 text-sand-charcoal/60 font-mono">
                 Autonomous product development & compounding equity
               </span>

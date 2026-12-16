@@ -22,9 +22,9 @@ const Footer = () => {
   const ecosystemLinks = [
     {
       name: 'FISCLOK',
-      category: 'FinTech Vault',
-      href: 'https://play.google.com/store/apps/details?id=com.astriorb.fincend',
-      isExternal: true,
+      category: 'Personal Finance (Android)',
+      href: '/products/fisclok',
+      isExternal: false,
       badge: 'LIVE',
       badgeColor: 'text-emerald-500 dark:text-emerald-400 bg-emerald-500/10 border-emerald-500/20',
       dotColor: 'bg-emerald-500',
@@ -39,13 +39,13 @@ const Footer = () => {
       dotColor: 'bg-citron',
     },
     {
-      name: 'Project ROW',
-      category: 'Smart Wearable IoT',
-      href: '/products?id=row',
+      name: 'Ride On Watch',
+      category: 'Rider App (Android)',
+      href: '/products/ride-on-watch',
       isExternal: false,
-      badge: 'HARDWARE R&D',
-      badgeColor: 'text-cyan-500 dark:text-cyan-400 bg-cyan-500/10 border-cyan-500/25',
-      dotColor: 'bg-cyan-400',
+      badge: 'OPEN SOURCE',
+      badgeColor: 'text-lime-700 dark:text-lime-300 bg-lime-500/10 border-lime-500/25',
+      dotColor: 'bg-lime-400',
     },
     {
       name: 'Project DocCo',
@@ -120,7 +120,11 @@ const Footer = () => {
   return (
     <footer className="dark:bg-obsidian bg-sand dark:border-white/10 border-sand-border dark:text-white text-sand-charcoal border-t relative overflow-hidden transition-colors duration-300">
       {/* Subtle Background Glow Accent */}
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 rounded-full dark:bg-citron-dim/50 bg-citron/5 blur-[160px] pointer-events-none" />
+      {/* A gradient rather than a blurred solid circle: same glow, and contrast checkers measure the real background. */}
+      <div
+        aria-hidden="true"
+        className="absolute -bottom-24 right-[15%] w-[36rem] h-[36rem] pointer-events-none bg-[radial-gradient(circle,rgba(234,146,22,0.10)_0%,rgba(234,146,22,0)_65%)] dark:bg-[radial-gradient(circle,rgba(234,146,22,0.16)_0%,rgba(234,146,22,0)_65%)]"
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12 pb-8 relative z-10">
         {/* 1. Executive Top Telemetry Bar */}
@@ -130,7 +134,7 @@ const Footer = () => {
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
               <span>LAB TELEMETRY // ACTIVE RUNTIME</span>
             </span>
-            <span className="dark:text-titanium-400 text-sand-charcoal/60 hidden sm:inline">
+            <span className="dark:text-titanium-400 text-sand-charcoal/75 hidden sm:inline">
               KERALA R&D HEADQUARTERS • GLOBAL DEPLOYMENTS
             </span>
           </div>
@@ -162,7 +166,7 @@ const Footer = () => {
                   <span className="text-lg sm:text-xl font-bold tracking-tight dark:text-white text-sand-charcoal font-mono leading-none">
                     AstriOrb
                   </span>
-                  <span className="block text-[9px] sm:text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/60 uppercase tracking-wider sm:tracking-widest mt-0.5 sm:mt-1">
+                  <span className="block text-[9px] sm:text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/75 uppercase tracking-wider sm:tracking-widest mt-0.5 sm:mt-1">
                     Private Limited • Kerala, India
                   </span>
                 </div>
@@ -170,7 +174,7 @@ const Footer = () => {
 
               {/* Mission Statement */}
               <p className="text-xs dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal max-w-sm mb-3 sm:mb-4">
-                An independent multi-product software and smart hardware engineering company. Conceived and architected from Kerala, engineering proprietary digital ecosystems across offline finance, AI taste graphs, clinical tools, and postural IoT telemetry.
+                An independent multi-product software company. Conceived and architected from Kerala, engineering proprietary digital ecosystems across offline finance, AI taste graphs, clinical tools, and rider navigation on the wrist.
               </p>
 
               {/* Founder / IP Badge */}
@@ -189,7 +193,7 @@ const Footer = () => {
 
             {/* Social Channels Row */}
             <div>
-              <div className="text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/60 uppercase tracking-wider mb-2.5">
+              <div className="text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/75 uppercase tracking-wider mb-2.5">
                 Lab Channels & Repositories
               </div>
               <div className="flex items-center gap-2">
@@ -217,9 +221,9 @@ const Footer = () => {
           <div className="lg:col-span-3">
             <div className="flex items-center gap-2 mb-4 pb-2 border-b dark:border-white/5 border-sand-border/60">
               <span className="w-1.5 h-1.5 rounded-full bg-citron" />
-              <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-citron">
+              <h2 className="text-xs font-mono font-bold uppercase tracking-wider text-citron">
                 Product Ecosystem
-              </h4>
+              </h2>
             </div>
 
             <ul className="space-y-2">
@@ -237,7 +241,7 @@ const Footer = () => {
                           <span>{link.name}</span>
                           <ExternalLink size={10} className="opacity-60 group-hover:opacity-100" />
                         </span>
-                        <span className="text-[10px] dark:text-titanium-400 text-sand-charcoal/60">
+                        <span className="text-[10px] dark:text-titanium-400 text-sand-charcoal/75">
                           {link.category}
                         </span>
                       </div>
@@ -255,7 +259,7 @@ const Footer = () => {
                         <span className="text-xs font-semibold dark:text-white text-sand-charcoal group-hover:text-citron transition-colors">
                           {link.name}
                         </span>
-                        <span className="text-[10px] dark:text-titanium-400 text-sand-charcoal/60">
+                        <span className="text-[10px] dark:text-titanium-400 text-sand-charcoal/75">
                           {link.category}
                         </span>
                       </div>
@@ -274,9 +278,9 @@ const Footer = () => {
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-4 pb-2 border-b dark:border-white/5 border-sand-border/60">
               <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
-              <h4 className="text-xs font-mono font-bold uppercase tracking-wider dark:text-white text-sand-charcoal">
+              <h2 className="text-xs font-mono font-bold uppercase tracking-wider dark:text-white text-sand-charcoal">
                 Company
-              </h4>
+              </h2>
             </div>
 
             <ul className="space-y-2">
@@ -291,7 +295,7 @@ const Footer = () => {
                         <span>{link.name}</span>
                         <ChevronRight size={12} className="opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all text-citron" />
                       </span>
-                      <span className="text-[10px] dark:text-titanium-400 text-sand-charcoal/60">
+                      <span className="text-[10px] dark:text-titanium-400 text-sand-charcoal/75">
                         {link.note}
                       </span>
                     </div>
@@ -311,9 +315,9 @@ const Footer = () => {
           <div className="lg:col-span-3">
             <div className="flex items-center gap-2 mb-4 pb-2 border-b dark:border-white/5 border-sand-border/60">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-              <h4 className="text-xs font-mono font-bold uppercase tracking-wider dark:text-white text-sand-charcoal">
+              <h2 className="text-xs font-mono font-bold uppercase tracking-wider dark:text-white text-sand-charcoal">
                 Legal & Governance
-              </h4>
+              </h2>
             </div>
 
             <ul className="space-y-1.5">
@@ -332,7 +336,7 @@ const Footer = () => {
               ))}
             </ul>
 
-            <div className="mt-4 pt-3 border-t dark:border-white/5 border-sand-border/60 text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/60 flex items-center gap-1.5">
+            <div className="mt-4 pt-3 border-t dark:border-white/5 border-sand-border/60 text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/75 flex items-center gap-1.5">
               <ShieldCheck className="w-3 h-3 text-emerald-400 shrink-0" />
               <span>Full compliance with GDPR & India DPDP Act.</span>
             </div>

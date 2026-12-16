@@ -11,7 +11,7 @@ import {
   ExternalLink,
   Download,
   Sliders,
-  Cpu,
+  Watch,
   Clock,
   CheckCircle2,
 } from 'lucide-react';
@@ -31,7 +31,7 @@ const HomeProductsPreview = () => {
       case 'continuum':
         return <Layers className="w-5 h-5 text-purple-400" />;
       case 'row':
-        return <Compass className="w-5 h-5 text-cyan-400" />;
+        return <Watch className="w-5 h-5 text-lime-400" />;
       default:
         return <Layers className="w-5 h-5 text-citron" />;
     }
@@ -67,11 +67,11 @@ const HomeProductsPreview = () => {
             Architecture & Design v1.4
           </span>
         );
-      case 'hardware-prototype':
+      case 'open-source':
         return (
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">
-            <Cpu className="w-3.5 h-3.5" />
-            Hardware Lab // Prototype v2
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-lime-500/15 dark:text-lime-300 text-lime-800 border border-lime-500/30">
+            <CheckCircle2 className="w-3 h-3" />
+            Free & Open Source ({version})
           </span>
         );
       default:
@@ -154,10 +154,10 @@ const HomeProductsPreview = () => {
         {/* Card Action Footer */}
         <div className="pt-4 border-t dark:border-white/10 border-sand-border flex items-center justify-between gap-3 mt-auto">
           <Link
-            to={`/products?id=${p.id}`}
+            to={p.pageUrl || `/products?id=${p.id}`}
             className="text-xs font-mono font-semibold text-citron hover:text-citron-light transition-colors flex items-center gap-1.5 group/link"
           >
-            <span>Explore Architecture</span>
+            <span>{p.pageUrl ? `Explore ${p.shortName || p.name}` : 'Explore Architecture'}</span>
             <ArrowRight size={13} className="group-hover/link:translate-x-1 transition-transform" />
           </Link>
 
@@ -196,7 +196,7 @@ const HomeProductsPreview = () => {
             <span className="text-citron">Engineered From Scratch.</span>
           </h2>
           <p className="text-base sm:text-lg dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
-            AstriOrb builds its own independent digital software and smart hardware solutions. Explore the core architectures below, or inspect comprehensive technical specifications in the Products Hub.
+            AstriOrb builds its own independent software products for web, Android and the wrist. Explore the core architectures below, or inspect comprehensive technical specifications in the Products Hub.
           </p>
         </div>
 
@@ -205,7 +205,7 @@ const HomeProductsPreview = () => {
           {leadingProducts.map((p) => renderProductCard(p, true))}
         </div>
 
-        {/* 2. BOTTOM ROW: 3 Specialized Ventures (DocCo, Continuum, Project ROW) */}
+        {/* 2. BOTTOM ROW: 3 Specialized Ventures (DocCo, Continuum, Ride On Watch) */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-12">
           {specializedProducts.map((p) => renderProductCard(p, false))}
         </div>
@@ -221,7 +221,7 @@ const HomeProductsPreview = () => {
               Explore Production Architectures & Blueprints
             </h3>
             <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 mt-1.5 leading-relaxed">
-              Explore Tastory’s culinary vector space, inspect FISCLOK's zero-knowledge MMKV vault, review Project ROW’s ESP32 BLE posture telemetry, and examine complete architectural blueprints.
+              Explore Tastory’s culinary vector space, see how FISCLOK keeps your ledger on your phone, see how Ride On Watch puts Google Maps directions on any smartwatch, and examine complete architectural blueprints.
             </p>
           </div>
 

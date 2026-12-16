@@ -22,7 +22,7 @@ const OfficeLocationCard = () => {
               </h3>
 
               <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal mb-5 sm:mb-8">
-                AstriOrb operates as a remote-first engineering venture studio with our central leadership, software architecture, and physical hardware R&D laboratory rooted in Kerala, India.
+                AstriOrb operates as a remote-first engineering venture studio with our central leadership, software architecture, and product engineering rooted in Kerala, India.
               </p>
 
               {/* Geographic Coordinates Grid */}
@@ -56,13 +56,13 @@ const OfficeLocationCard = () => {
                 <div className="p-3 sm:p-4 rounded-xl dark:bg-titanium-900 bg-sand-border/40 border dark:border-white/5 border-sand-border space-y-0.5 sm:space-y-1 sm:col-span-2">
                   <div className="flex items-center gap-1.5 sm:gap-2 text-[10px] sm:text-xs font-mono text-laser-cyan">
                     <Cpu size={13} />
-                    <span>HARDWARE & IOT LAB</span>
+                    <span>PRODUCT ENGINEERING STUDIO</span>
                   </div>
                   <div className="text-xs sm:text-sm font-bold font-mono dark:text-white text-sand-charcoal">
-                    Project ROW Hardware Prototyping Facility
+                    In-House Design, Build & Release
                   </div>
                   <p className="text-[10px] sm:text-[11px] font-mono dark:text-titanium-400 text-sand-charcoal/60">
-                    Embedded microcontroller PCB assembly, Bluetooth LE sensor calibration & telemetry testing.
+                    Android, web and cloud product development, automated testing and real-world field trials.
                   </p>
                 </div>
               </div>
@@ -89,9 +89,9 @@ const OfficeLocationCard = () => {
                 <span>FOUNDER DIRECT CHANNELS</span>
               </div>
 
-              <h4 className="text-lg sm:text-2xl font-bold font-mono dark:text-white text-sand-charcoal mb-1.5 sm:mb-2">
+              <h3 className="text-lg sm:text-2xl font-bold font-mono dark:text-white text-sand-charcoal mb-1.5 sm:mb-2">
                 Connect with Mohammed Hashim
-              </h4>
+              </h3>
 
               <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal mb-4 sm:mb-6">
                 Direct access to our Founder & Lead Architect for technical interviews, angel syndicate discussions, and strategic partnerships.

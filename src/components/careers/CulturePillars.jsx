@@ -10,7 +10,7 @@ const pillars = [
     tag: 'POLYGLOT EXPOSURE',
     color: 'text-citron',
     description:
-      'Gain real hands-on experience across Flutter, React Native, TypeScript, Node.js, and embedded ESP32 C++ firmware. You will never be pigeonholed into a single boring micro-task.',
+      'Gain real hands-on experience across Flutter, React Native, TypeScript, Node.js, and native Android (Kotlin). You will never be pigeonholed into a single boring micro-task.',
   },
   {
     icon: Clock,
@@ -34,7 +34,7 @@ const pillars = [
     tag: 'REAL IMPACT',
     color: 'text-purple-400',
     description:
-      'We do not rent your brain to third-party clients. Every feature and hardware PCB you engineer contributes to AstriOrb’s compounding intellectual property.',
+      'We do not rent your brain to third-party clients. Every feature you engineer contributes to AstriOrb’s compounding intellectual property.',
   },
 ];
 

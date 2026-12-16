@@ -172,9 +172,9 @@ const ProjectProgressModal = ({ isOpen, onClose }) => {
                     {/* Content */}
                     <div className="flex-1">
                       <div className="flex items-baseline justify-between mb-1">
-                        <h4 className="text-sm font-semibold text-white font-mono">
+                        <h3 className="text-sm font-semibold text-white font-mono">
                           {step.phase}
-                        </h4>
+                        </h3>
                         <span className="text-[11px] font-mono text-titanium-400">
                           {step.date}
                         </span>

@@ -1,4 +1,10 @@
 import { Helmet } from 'react-helmet-async';
+import {
+  DEFAULT_DESCRIPTION,
+  DEFAULT_IMAGE,
+  absoluteUrl,
+  formatTitle,
+} from '../data/routeMeta';
 
 const SEO = ({
   title,
@@ -11,15 +17,12 @@ const SEO = ({
   modifiedTime,
   author,
   schema,
+  noindex = false,
 }) => {
-  const siteTitle = title
-    ? (title.includes('AstriOrb') ? title : `${title} | AstriOrb`)
-    : 'AstriOrb — Multi-Product Software & Smart Hardware House';
-  const siteDescription =
-    description ||
-    'AstriOrb is an independent product technology company from Kerala, India. We engineer software and smart hardware platforms across finance, food tech, healthcare, productivity, and smart hardware.';
-  const siteImage = image || 'https://astriorb.com/logo.png';
-  const siteUrl = url ? `https://astriorb.com${url.startsWith('/') ? url : `/${url}`}` : 'https://astriorb.com';
+  const siteTitle = formatTitle(title);
+  const siteDescription = description || DEFAULT_DESCRIPTION;
+  const siteImage = image || DEFAULT_IMAGE;
+  const siteUrl = absoluteUrl(url);
 
   const schemas = Array.isArray(schema) ? schema : schema ? [schema] : [];
 
@@ -29,8 +32,11 @@ const SEO = ({
       <title>{siteTitle}</title>
       <meta name="description" content={siteDescription} />
       {keywords && <meta name="keywords" content={keywords} />}
-      <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-      <link rel="canonical" href={siteUrl} />
+      <meta
+        name="robots"
+        content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}
+      />
+      {!noindex && <link rel="canonical" href={siteUrl} />}
 
       {/* Open Graph / Facebook */}
       <meta property="og:type" content={type} />

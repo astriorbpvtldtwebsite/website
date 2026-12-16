@@ -32,13 +32,13 @@ const divisions = [
   {
     id: 'fisclok',
     num: 'DIVISION 02',
-    name: 'Zero-Knowledge Privacy & FinTech',
+    name: 'Private Personal Finance',
     product: 'FISCLOK (Live on Google Play v1.0.2)',
     icon: ShieldCheck,
     color: 'text-emerald-400',
     borderGlow: 'hover:border-emerald-500/50',
     description:
-      'Builds uncompromising local-first financial applications where data remains strictly on the user’s device via MMKV AES-256 encryption. Zero tracking, zero ads.',
+      'Builds local-first finance apps where your records stay in encrypted storage on your phone, with optional backup to your own Google Drive. No tracking, no ads.',
     tech: ['React Native', 'MMKV Storage', 'Google Drive API', 'TypeScript'],
     status: 'Live on Google Play • Major Update in R&D',
     statusMobile: 'Live • Play Store',
@@ -46,16 +46,16 @@ const divisions = [
   {
     id: 'row',
     num: 'DIVISION 03',
-    name: 'Connected Hardware & Embedded IoT',
-    product: 'Project ROW (Hardware Gadget + App)',
+    name: 'Mobility & Rider Tools',
+    product: 'Ride On Watch (ROW)',
     icon: Compass,
     color: 'text-laser-cyan',
     borderGlow: 'hover:border-laser-cyan/50',
     description:
-      'Co-engineers custom microcontroller hardware gadgets with smartphone routing software, utilizing Bluetooth LE 5.0 for distraction-free ambient guidance.',
-    tech: ['ESP32-S3', 'Embedded C/C++', 'BLE 5.0', 'Custom PCB'],
-    status: 'Hardware Prototype in Active Testing',
-    statusMobile: 'Prototype in R&D',
+      "Builds Android tools for motorcycle riders: Google Maps' turn-by-turn directions on any smartwatch, plus a 3D garage with maintenance reminders and a GPS odometer.",
+    tech: ['Flutter', 'Kotlin', 'model-viewer 3D', 'OpenStreetMap'],
+    status: 'v1.0.0 Finished • Open Source Soon',
+    statusMobile: 'v1.0.0 Finished',
   },
   {
     id: 'health-os',
@@ -85,7 +85,7 @@ const CompanyDivisions = () => {
           Four Specialized Operating Divisions
         </h2>
         <p className="text-sm sm:text-lg dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
-          Rather than relying on a single volatile revenue stream, AstriOrb develops four dedicated technical divisions across consumer, privacy, IoT, and health.
+          Rather than relying on a single volatile revenue stream, AstriOrb develops four dedicated technical divisions across consumer, privacy, mobility, and health.
         </p>
       </div>
 

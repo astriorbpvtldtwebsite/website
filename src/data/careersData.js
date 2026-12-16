@@ -19,25 +19,6 @@ export const jobRoles = [
     techStack: ['React Native', 'Flutter', 'TypeScript', 'Node.js', 'Supabase'],
   },
   {
-    id: 'embedded-iot',
-    title: 'Embedded Hardware & IoT Specialist',
-    department: 'Hardware R&D',
-    category: 'hardware',
-    location: 'Hybrid / Remote (Kerala, India)',
-    type: 'Contract / Project-Based',
-    experience: 'Maker / Embedded Specialist',
-    color: 'text-laser-cyan',
-    badge: 'Hardware Lab',
-    description:
-      'Work directly with our founder on Project ROW, prototyping custom ambient navigation hardware gadgets, Bluetooth LE 5.0 telemetry, and low-power microcontroller firmware.',
-    highlights: [
-      'Hardware-software telemetry co-design pairing gadgets to mobile apps',
-      'Ultra-low power optimization for sub-15mA operational battery draw',
-      'Firmware programming for ESP32-S3 dual-core microcontrollers',
-    ],
-    techStack: ['Embedded C/C++', 'ESP32-S3', 'BLE 5.0', 'Custom PCB', 'Sensors'],
-  },
-  {
     id: 'clinical-researcher',
     title: 'Clinical Data & Domain Researcher',
     department: 'HealthTech Research',

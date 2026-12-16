@@ -5,17 +5,16 @@ import { ArrowLeft, FileText } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 
 const TermsOfService = () => {
     return (
         <>
             <SEO
-                title="Terms of Service | AstriOrb"
-                description="Terms of Service for AstriOrb Pvt. Ltd. governing the use of our website and services."
-                url="/terms"
+                {...pageMeta['/terms']}
             />
             <Navbar />
-            <main className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
+            <main id="main-content" className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     {/* Back Link */}
                     <motion.div

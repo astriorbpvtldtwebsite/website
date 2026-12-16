@@ -31,12 +31,12 @@ const inquiryTypes = [
     badge: 'DocCo Clinical',
   },
   {
-    value: 'row_hardware',
-    label: 'Embedded Hardware OEM (Project ROW)',
-    shortLabel: 'Hardware (Project ROW)',
-    title: 'Embedded Hardware OEM',
-    subtitle: 'Project ROW • ESP32 BLE Hardware & Firmware',
-    badge: 'Project ROW',
+    value: 'row_feedback',
+    label: 'Ride On Watch (ROW) Feedback',
+    shortLabel: 'Ride On Watch',
+    title: 'Ride On Watch & Riders',
+    subtitle: 'ROW • Feedback, Watch Compatibility & Open Source',
+    badge: 'Ride On Watch',
   },
   {
     value: 'fisclok_support',

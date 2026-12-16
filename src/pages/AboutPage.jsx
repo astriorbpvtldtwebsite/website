@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 import { motion } from 'framer-motion';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
@@ -20,7 +21,7 @@ const AboutPage = () => {
     '@type': 'AboutPage',
     name: 'About AstriOrb Pvt. Ltd. | Multi-Product Venture Studio',
     description:
-      'Learn about AstriOrb Pvt. Ltd. — an autonomous multi-product engineering and smart hardware venture studio founded in Kerala, India by Mohammed Hashim. Explore our founding thesis, leadership pedigree, and 4 specialized technical divisions.',
+      'Learn about AstriOrb Pvt. Ltd. — an autonomous multi-product software engineering venture studio founded in Kerala, India by Mohammed Hashim. Explore our founding thesis, leadership pedigree, and 4 specialized technical divisions.',
     url: 'https://astriorb.com/about',
     mainEntity: {
       '@type': 'Organization',
@@ -42,15 +43,13 @@ const AboutPage = () => {
   return (
     <>
       <SEO
-        title="About AstriOrb Pvt. Ltd. | Multi-Product Venture Studio"
-        description="Learn about AstriOrb Pvt. Ltd. — an autonomous multi-product engineering and smart hardware venture studio founded in Kerala, India by Mohammed Hashim. Explore our founding thesis, leadership pedigree, and 4 specialized technical divisions."
-        url="/about"
+        {...pageMeta['/about']}
         schema={aboutSchema}
       />
 
       <Navbar />
 
-      <main className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
+      <main id="main-content" className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
         {/* Subtle Tech Grid Ambient Background */}
         <div className="absolute inset-0 bg-tech-grid opacity-25 pointer-events-none" />
 

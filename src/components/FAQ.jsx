@@ -7,12 +7,12 @@ const faqs = [
   {
     question: 'What is AstriOrb and how does it differ from other tech companies?',
     answer:
-      'AstriOrb Pvt. Ltd. is an independent multi-product technology and hardware company founded in 2025 by Mohammed Hashim in Kerala, India. Unlike IT service companies or single-product startups, AstriOrb develops, owns, and scales an interconnected suite of proprietary products solving everyday challenges across finance, culinary social discovery, healthcare, productivity, and IoT navigation — inspired by the multi-product models of Zoho, Google, and Microsoft.',
+      'AstriOrb Pvt. Ltd. is an independent multi-product technology company founded in 2025 by Mohammed Hashim in Kerala, India. Unlike IT service companies or single-product startups, AstriOrb develops, owns, and scales an interconnected suite of proprietary products solving everyday challenges across finance, culinary social discovery, healthcare, productivity, and rider navigation — inspired by the multi-product models of Zoho, Google, and Microsoft.',
   },
   {
     question: 'What are the 5 core projects currently in AstriOrb’s ecosystem?',
     answer:
-      'Our portfolio includes: (1) FISCLOK — live personal finance manager on Google Play; (2) Project Tastory — our flagship culinary exploration and social recipe platform (MVP completed, funding phase); (3) Project DocCo — a clinical workflow and medical platform (development completed, client/research phase); (4) Project Continuum — an advanced project management suite for freelancers & coordinators (MVP testing); and (5) Project ROW — an intelligent navigation ecosystem combining a smart app and custom hardware gadget.',
+      'Our portfolio includes: (1) FISCLOK — live personal finance manager on Google Play; (2) Project Tastory — our flagship culinary exploration and social recipe platform (MVP completed, funding phase); (3) Project DocCo — a clinical workflow and medical platform (development completed, client/research phase); (4) Project Continuum — an advanced project management suite for freelancers & coordinators (MVP testing); and (5) Ride On Watch (ROW) — a free, open-source Android app that sends Google Maps’ turn-by-turn directions to any smartwatch, plus a 3D garage for your motorcycle (version 1.0.0 finished).',
   },
   {
     question: 'Does FISCLOK collect my financial data or require cloud accounts?',
@@ -30,9 +30,9 @@ const faqs = [
       'DocCo is designed to streamline clinical documentation and diagnostic tracking between doctors and clinics; its core development is complete and it is currently undergoing field research and client stakeholder alignment. Continuum is an ultra-fast project orchestration suite tailored for freelancers and multi-project leads, currently undergoing private testing.',
   },
   {
-    question: 'What makes Project ROW unique?',
+    question: 'What is Ride On Watch (ROW)?',
     answer:
-      'Project ROW breaks out of screen-only limitations by combining an intelligent routing mobile application with a dedicated smart hardware gadget. It provides ambient, distraction-free navigation cues without requiring drivers or travelers to constantly stare at smartphone screens.',
+      "Ride On Watch is an Android app for motorcycle riders. You navigate in Google Maps as usual; ROW reads Google Maps' navigation notification and posts a short alert such as -> RIGHT NOW that any smartwatch or budget fitness band can show, timed to your speed, so your wrist buzzes before every turn. Its Garage shows your bike in 3D with maintenance reminders and a GPS odometer. It is free, needs no account, and keeps everything on your phone. Ride On Watch works with Google Maps but is an independent project, not affiliated with Google.",
   },
   {
     question: 'Who leads the architecture and engineering at AstriOrb?',
@@ -48,14 +48,14 @@ const faqs = [
 
 const FAQItem = ({ faq, isOpen, onToggle }) => {
   return (
-    <motion.div variants={fadeInUp} className="rounded-2xl overflow-hidden border border-white/10 bg-titanium-900/80 transition-colors">
+    <motion.div variants={fadeInUp} className="rounded-2xl overflow-hidden border dark:border-white/10 border-sand-border dark:bg-titanium-900/80 bg-white/90 shadow-sm transition-colors">
       <button
         type="button"
         onClick={onToggle}
         aria-expanded={isOpen}
-        className="w-full p-5 sm:p-6 flex justify-between items-center text-left cursor-pointer hover:bg-white/[0.02] transition-colors"
+        className="w-full p-5 sm:p-6 flex justify-between items-center text-left cursor-pointer dark:hover:bg-white/[0.02] hover:bg-sand-border/20 transition-colors"
       >
-        <h3 className="text-base sm:text-lg font-semibold text-white pr-4 font-mono">
+        <h3 className="text-base sm:text-lg font-semibold dark:text-white text-sand-charcoal pr-4 font-mono">
           {faq.question}
         </h3>
         <motion.div
@@ -75,7 +75,7 @@ const FAQItem = ({ faq, isOpen, onToggle }) => {
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.25, ease: 'easeInOut' }}
           >
-            <div className="px-5 sm:px-6 pb-5 sm:pb-6 text-xs sm:text-sm text-titanium-300 leading-relaxed border-t border-white/10 pt-4 font-normal">
+            <div className="px-5 sm:px-6 pb-5 sm:pb-6 text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed border-t dark:border-white/10 border-sand-border pt-4 font-normal">
               {faq.answer}
             </div>
           </motion.div>
@@ -89,20 +89,20 @@ const FAQ = () => {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <div id="faq" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-white">
+    <div id="faq" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 dark:text-white text-sand-charcoal">
       {/* Header */}
       <motion.div variants={fadeInUp} className="text-center max-w-3xl mx-auto mb-16">
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-titanium-800/80 border border-citron/30 mb-4">
+        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full dark:bg-titanium-800/80 bg-white border border-citron/30 mb-4">
           <HelpCircle className="w-3.5 h-3.5 text-citron" />
           <span className="text-xs font-mono font-semibold text-citron uppercase tracking-wider">
             KNOWLEDGE BASE & FAQ
           </span>
         </div>
 
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight mb-4">
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold dark:text-white text-sand-charcoal tracking-tight mb-4">
           Frequently Asked Questions
         </h2>
-        <p className="text-base sm:text-lg text-titanium-300 leading-relaxed font-normal">
+        <p className="text-base sm:text-lg dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
           Everything you need to know about AstriOrb, our 5 core products, and our engineering roadmap.
         </p>
       </motion.div>

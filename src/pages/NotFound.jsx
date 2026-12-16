@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Compass, Home, HelpCircle } from 'lucide-react';
 import SEO from '../components/SEO';
+import { notFoundMeta } from '../data/routeMeta';
 
 const NotFound = () => {
   const handleMouseEnter = () => document.dispatchEvent(new Event('cursor-enter'));
@@ -18,8 +19,8 @@ const NotFound = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-sand dark:bg-obsidian text-sand-charcoal dark:text-white flex flex-col justify-center items-center px-4 relative overflow-hidden transition-colors duration-300">
-      <SEO title="Page Not Found" description="The page you are looking for does not exist on AstriOrb." />
+    <main id="main-content" className="min-h-screen bg-sand dark:bg-obsidian text-sand-charcoal dark:text-white flex flex-col justify-center items-center px-4 relative overflow-hidden transition-colors duration-300">
+      <SEO {...notFoundMeta} />
 
       {/* Floating Stars */}
       <div className="absolute inset-0 opacity-20 pointer-events-none">
@@ -124,7 +125,7 @@ const NotFound = () => {
           </motion.div>
         </motion.div>
       </div>
-    </div>
+    </main>
   );
 };
 

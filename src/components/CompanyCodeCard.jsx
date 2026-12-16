@@ -177,14 +177,14 @@ const TABS = [
       },
       {
         tokens: [
-          { text: '  "project_row": {', color: 'text-cyan-300 font-bold' },
-          { text: ' // Smart Posture Wearable & Ambient IoT', color: 'text-titanium-500 italic' },
+          { text: '  "ride_on_watch": {', color: 'text-cyan-300 font-bold' },
+          { text: ' // Google Maps directions on your smartwatch', color: 'text-titanium-500 italic' },
         ],
       },
       {
         tokens: [
           { text: '    "stage": ', color: 'text-cyan-300' },
-          { text: '"Hardware Lab // Prototype v2 (BLE 5.3 + IMU)"', color: 'text-emerald-400' },
+          { text: '"v1.0.0 // Free & Open Source"', color: 'text-emerald-400' },
         ],
       },
       {
@@ -255,7 +255,7 @@ const TABS = [
       },
       {
         tokens: [
-          { text: '  ├── [R&D]   project-row-hw     v0.2.1 (BLE 5.3 Connected)', color: 'text-cyan-300' },
+          { text: '  ├── [DONE]  ride-on-watch      v1.0.0 (Android, Open Source)', color: 'text-cyan-300' },
         ],
       },
       {

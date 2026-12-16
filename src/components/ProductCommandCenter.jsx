@@ -727,7 +727,7 @@ const ProductCommandCenter = ({ onSelectProduct, initialProductId }) => {
                       <span className="w-2 h-2 rounded-full bg-citron animate-pulse" />
                     )}
                   </div>
-                  <h4 className="text-sm font-bold dark:text-white text-sand-charcoal font-mono">{p.name}</h4>
+                  <h3 className="text-sm font-bold dark:text-white text-sand-charcoal font-mono">{p.name}</h3>
                   <p className="text-[11px] dark:text-titanium-400 text-sand-charcoal/60 truncate mt-0.5">{p.tagline}</p>
                 </button>
               );

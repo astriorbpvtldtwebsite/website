@@ -5,17 +5,16 @@ import { ArrowLeft, Shield, Lock, Mail, Cloud, AlertTriangle, Globe } from 'luci
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 
 const FisclokPrivacyPolicy = () => {
     return (
         <>
             <SEO
-                title="Privacy Policy - Fisclok | AstriOrb"
-                description="Privacy Policy for Fisclok, a personal finance management app by AstriOrb Private Limited. Your data is stored on your device; optional Google Drive Backup writes a copy to your own Drive."
-                url="/fisclok/privacy-policy"
+                {...pageMeta['/fisclok/privacy-policy']}
             />
             <Navbar />
-            <main className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
+            <main id="main-content" className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     {/* Back Link */}
                     <motion.div

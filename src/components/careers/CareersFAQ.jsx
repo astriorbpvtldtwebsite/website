@@ -6,15 +6,15 @@ import SpotlightCard from '../SpotlightCard';
 const faqs = [
   {
     q: 'Do you hire freshers and self-taught developers?',
-    a: 'Yes, absolutely. We evaluate working GitHub repositories, deployed mobile applications, and embedded hardware projects rather than formal university degrees or arbitrary years of corporate experience. If you can build, you belong here.',
+    a: 'Yes, absolutely. We evaluate working GitHub repositories, deployed mobile applications, and shipped side projects rather than formal university degrees or arbitrary years of corporate experience. If you can build, you belong here.',
   },
   {
     q: 'Is the work completely remote?',
-    a: 'Yes. AstriOrb operates remote-first across Kerala and India. For embedded hardware engineers working on Project ROW, we conduct periodic in-person lab sessions in Kerala to calibrate physical PCBs and sensor nodes.',
+    a: 'Yes. AstriOrb operates remote-first across Kerala and India.',
   },
   {
     q: 'What technologies will I work with?',
-    a: 'You will work across Flutter, React Native, TypeScript, Node.js, Supabase, PostgreSQL, Embedded C/C++ on ESP32-S3 microcontrollers, and Bluetooth LE 5.0 telemetry. We encourage polyglot problem solving.',
+    a: 'You will work across Flutter, React Native, TypeScript, Node.js, Supabase, PostgreSQL, native Android (Kotlin), and real-time GPS and notification engines. We encourage polyglot problem solving.',
   },
   {
     q: 'How fast do you make hiring decisions?',
@@ -52,9 +52,9 @@ const CareersFAQ = () => {
                 aria-expanded={isOpen}
                 className="w-full flex items-center justify-between text-left gap-3 sm:gap-4 cursor-pointer"
               >
-                <h4 className="text-xs sm:text-base font-bold font-mono dark:text-white text-sand-charcoal">
+                <h3 className="text-xs sm:text-base font-bold font-mono dark:text-white text-sand-charcoal">
                   {faq.q}
-                </h4>
+                </h3>
                 <ChevronDown
                   size={16}
                   className={`text-citron shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''

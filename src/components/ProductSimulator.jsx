@@ -302,9 +302,9 @@ const ProductSimulator = () => {
                           </div>
                         </div>
 
-                        <h4 className="text-xl font-bold text-white mb-2 leading-snug">
+                        <h3 className="text-xl font-bold text-white mb-2 leading-snug">
                           {matchedRecipe.title}
-                        </h4>
+                        </h3>
                         <p className="text-xs text-citron font-mono mb-4">
                           Profile: {matchedRecipe.profile} • Prep: {matchedRecipe.prep}
                         </p>

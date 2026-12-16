@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 import { useSearchParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
@@ -12,7 +13,7 @@ import Footer from '../components/Footer';
 import ProductHeroSection from '../components/products/ProductHeroSection';
 import FlagshipSpotlight from '../components/products/FlagshipSpotlight';
 import FisclokLiveSpotlight from '../components/products/FisclokLiveSpotlight';
-import HardwareLabSpotlight from '../components/products/HardwareLabSpotlight';
+import RideOnWatchSpotlight from '../components/products/RideOnWatchSpotlight';
 import DualProductCards from '../components/products/DualProductCards';
 import ProductPhilosophy from '../components/products/ProductPhilosophy';
 import ProductShowcaseModal from '../components/ProductShowcaseModal';
@@ -72,7 +73,7 @@ const ProductsPage = () => {
     '@type': 'CollectionPage',
     name: 'AstriOrb Products & Systems Architecture',
     description:
-      "Discover AstriOrb's 5 proprietary products: FISCLOK, Tastory, Project ROW, DocCo, and Continuum. Explore zero-knowledge vaults, ESP32 smart wearables, clinical protocols, and first-principles architecture.",
+      "Discover AstriOrb's 5 products: FISCLOK, Tastory, Ride On Watch, DocCo, and Continuum. Explore zero-knowledge finance vaults, Google Maps directions on your smartwatch, clinical workflows, and first-principles architecture.",
     url: 'https://astriorb.com/products',
     mainEntity: {
       '@type': 'ItemList',
@@ -108,9 +109,9 @@ const ProductsPage = () => {
         {
           '@type': 'ListItem',
           position: 5,
-          name: 'Project ROW',
-          description: 'Smart posture wearable device and companion mobile telemetry app with ESP32 BLE.',
-          url: 'https://astriorb.com/products?id=row',
+          name: 'Ride On Watch (ROW)',
+          description: "Free, open-source Android app that sends Google Maps' turn-by-turn directions to any smartwatch, plus a 3D garage for your motorcycle.",
+          url: 'https://astriorb.com/products/ride-on-watch',
         },
       ],
     },
@@ -119,15 +120,13 @@ const ProductsPage = () => {
   return (
     <>
       <SEO
-        title="Products & Systems Architecture | AstriOrb Digital Ecosystem"
-        description="Discover AstriOrb's 5 proprietary products: FISCLOK, Tastory, Project ROW, DocCo, and Continuum. Explore zero-knowledge vaults, ESP32 smart wearables, clinical protocols, and first-principles architecture."
-        url="/products"
+        {...pageMeta['/products']}
         schema={productsCollectionSchema}
       />
 
       <Navbar />
 
-      <main className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
+      <main id="main-content" className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
         {/* Subtle Tech Grid Background */}
         <div className="absolute inset-0 bg-tech-grid opacity-25 pointer-events-none" />
 
@@ -172,14 +171,14 @@ const ProductsPage = () => {
             </motion.div>
           )}
 
-          {/* 4. Physical-Digital Hardware Lab (Project ROW) */}
+          {/* 4. Ride On Watch (ROW) */}
           {shouldShow('row') && (
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4 }}
             >
-              <HardwareLabSpotlight
+              <RideOnWatchSpotlight
                 product={rowProduct}
                 onOpenBlueprintModal={setSelectedBlueprintProduct}
               />
@@ -219,7 +218,7 @@ const ProductsPage = () => {
                   Partner with AstriOrb on High-Impact Products
                 </h3>
                 <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
-                  Whether you are an angel syndicate reviewing Tastory’s consumer rollout, an enterprise team assessing DocCo’s compliance ledger, or an OEM exploring Project ROW’s ESP32 BLE hardware — we welcome technical audits and partnership inquiries.
+                  Whether you are an angel syndicate reviewing Tastory’s consumer rollout, an enterprise team assessing DocCo’s compliance ledger, or a rider community interested in Ride On Watch — we welcome technical audits and partnership inquiries.
                 </p>
               </div>
 

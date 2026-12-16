@@ -115,9 +115,9 @@ const JobApplicationModal = ({ job, isOpen, onClose }) => {
               <div className="w-14 h-14 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mx-auto">
                 <CheckCircle2 size={30} />
               </div>
-              <h4 className="text-lg font-bold font-mono">
+              <h3 className="text-lg font-bold font-mono">
                 Application Email Prepared
-              </h4>
+              </h3>
               <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 max-w-sm mx-auto leading-relaxed">
                 Your email client was prompted to send your dossier directly to <code className="text-citron">hashim@astriorb.com</code>. We review every portfolio within 3 to 5 business days.
               </p>

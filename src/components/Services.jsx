@@ -61,12 +61,12 @@ const Services = () => {
       tag: 'DISTRIBUTED_CLOUD',
     },
     {
-      Icon: Cpu,
-      title: 'Smart Hardware & Embedded IoT Prototyping',
+      Icon: Smartphone,
+      title: 'Native Android & Smartwatch Integration',
       description:
-        'Bridging the physical and digital domains by designing custom smart hardware gadgets paired seamlessly with low-latency mobile telemetry via Bluetooth LE.',
-      products: 'Powering Project ROW',
-      tag: 'EMBEDDED_TELEMETRY',
+        'Native Kotlin services, background engines and notification pipelines that run with the app closed, and alerts built to show reliably on any smartwatch or budget fitness band.',
+      products: 'Powering Ride On Watch',
+      tag: 'ANDROID_NATIVE',
     },
     {
       Icon: Database,
@@ -93,7 +93,7 @@ const Services = () => {
           Core Engineering Capabilities
         </h2>
         <p className="text-base sm:text-lg dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
-          The technical foundation powering our 5 proprietary products. From low-level embedded hardware and BLE telemetry to high-throughput cloud networks and local encrypted storage.
+          The technical foundation powering our 5 proprietary products. From native Android services and real-time guidance engines to high-throughput cloud networks and local encrypted storage.
         </p>
       </div>
 
@@ -142,11 +142,11 @@ const Services = () => {
                 <span className="w-1.5 h-1.5 rounded-full bg-citron animate-pulse" />
                 <span>SYSTEM ARSENAL // PRODUCTION-GRADE TOOLING</span>
               </div>
-              <h4 className="text-xl sm:text-2xl font-bold dark:text-white text-sand-charcoal font-mono tracking-tight">
+              <h3 className="text-xl sm:text-2xl font-bold dark:text-white text-sand-charcoal font-mono tracking-tight">
                 Battle-Tested Engineering Ecosystem
-              </h4>
+              </h3>
               <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 mt-1 max-w-xl leading-relaxed">
-                Zero bloat. High-performance tooling powering embedded hardware firmware, offline-encrypted mobile vaults, and distributed cloud backends.
+                Zero bloat. High-performance tooling powering native Android services, offline-encrypted mobile vaults, and distributed cloud backends.
               </p>
             </div>
 
@@ -199,27 +199,27 @@ const Services = () => {
               </div>
             </div>
 
-            {/* Column 2: Embedded IoT & Hardware */}
+            {/* Column 2: Native Android & Smartwatch */}
             <div className="p-4 sm:p-5 rounded-xl dark:bg-titanium-950/60 bg-sand-border/30 border dark:border-white/5 border-sand-border flex flex-col justify-between group/col hover:border-cyan-400/40 transition-all">
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-[11px] font-mono text-cyan-300 font-bold uppercase tracking-wider">
-                    02 // Smart Hardware
+                    02 // Android Native
                   </span>
-                  <Cpu className="w-4 h-4 text-cyan-300" />
+                  <Smartphone className="w-4 h-4 text-cyan-300" />
                 </div>
                 <div className="text-xs font-bold dark:text-white text-sand-charcoal font-mono mb-1">
-                  BLE 5.3 & IMU Telemetry
+                  Background Services & Watch Alerts
                 </div>
                 <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 leading-relaxed mb-4">
-                  Low-power embedded sensor fusion and real-time haptic feedback.
+                  Headless engines, GPS foreground services and notifications any smartwatch can mirror.
                 </p>
                 <div className="flex flex-wrap gap-1.5 mb-4">
                   {[
-                    { name: 'Embedded C++', icon: SiCplusplus, color: 'text-blue-400' },
-                    { name: 'BLE 5.3', icon: Radio, color: 'text-cyan-300' },
-                    { name: 'ESP32', icon: Cpu, color: 'text-emerald-400' },
-                    { name: 'Sensor Fusion', icon: Compass, color: 'text-citron' },
+                    { name: 'Kotlin', icon: Code2, color: 'text-purple-400' },
+                    { name: 'Flutter', icon: SiFlutter, color: 'text-cyan-300' },
+                    { name: 'GPS Services', icon: Compass, color: 'text-emerald-400' },
+                    { name: 'Watch Alerts', icon: Radio, color: 'text-citron' },
                   ].map((t) => {
                     const Icon = t.icon;
                     return (
@@ -235,7 +235,7 @@ const Services = () => {
                 </div>
               </div>
               <div className="text-[10px] font-mono text-cyan-300 pt-2.5 border-t dark:border-white/5 border-sand-border/60">
-                → Powering Project ROW
+                → Powering Ride On Watch
               </div>
             </div>
 
@@ -249,10 +249,10 @@ const Services = () => {
                   <ShieldCheck className="w-4 h-4 text-emerald-400" />
                 </div>
                 <div className="text-xs font-bold dark:text-white text-sand-charcoal font-mono mb-1">
-                  Zero-Knowledge Vaults
+                  On-Device Encrypted Storage
                 </div>
                 <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 leading-relaxed mb-4">
-                  Strict on-device encrypted storage with zero corporate telemetry.
+                  Data kept in encrypted storage on the user's phone, with no telemetry.
                 </p>
                 <div className="flex flex-wrap gap-1.5 mb-4">
                   {[

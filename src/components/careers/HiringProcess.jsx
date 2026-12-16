@@ -11,7 +11,7 @@ const steps = [
     tag: 'PROJECTS > RESUMES',
     color: 'text-citron',
     description:
-      'We evaluate personal GitHub repositories, deployed mobile applications, or hardware schematics. We care about authentic technical curiosity and your ability to ship.',
+      'We evaluate personal GitHub repositories, deployed mobile applications, or shipped side projects. We care about authentic technical curiosity and your ability to ship.',
   },
   {
     step: '02',

@@ -4,7 +4,7 @@ import {
   Layers,
   Sparkles,
   ShieldCheck,
-  Cpu,
+  Watch,
   Activity,
   Kanban,
   CheckCircle2,
@@ -28,12 +28,12 @@ const stats = [
     borderColor: 'border-citron/30',
   },
   {
-    label: 'Smart Posture Wearable',
-    value: 'Project ROW v2',
-    sub: 'Espressif ESP32 BLE',
-    icon: Cpu,
-    color: 'text-laser-cyan',
-    borderColor: 'border-laser-cyan/30',
+    label: 'Rider App (Android)',
+    value: 'Ride On Watch v1.0',
+    sub: 'Free & Open Source',
+    icon: Watch,
+    color: 'dark:text-lime-300 text-lime-700',
+    borderColor: 'border-lime-500/30',
   },
   {
     label: 'Enterprise Clinical',
@@ -57,7 +57,7 @@ const categories = [
   { id: 'all', label: 'All Products (5)', icon: Layers },
   { id: 'fisclok', label: 'FISCLOK', icon: ShieldCheck, badge: 'Live' },
   { id: 'tastory', label: 'Tastory', icon: Sparkles, badge: 'Flagship' },
-  { id: 'row', label: 'Project ROW', icon: Cpu, badge: 'Hardware' },
+  { id: 'row', label: 'Ride On Watch', icon: Watch, badge: 'Rider' },
   { id: 'docco', label: 'DocCo', icon: Activity, badge: 'Clinical' },
   { id: 'continuum', label: 'Continuum', icon: Kanban, badge: 'Founder OS' },
 ];
@@ -82,14 +82,14 @@ const ProductHeroSection = ({ activeCategory, onSelectCategory }) => {
 
           {/* Main Title */}
           <h1 className="text-2xl xs:text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight dark:text-white text-sand-charcoal mb-4 sm:mb-6 leading-tight">
-            Proprietary Software & <br />
+            Proprietary Software, <br />
             <span className="bg-gradient-flame bg-clip-text text-transparent">
-              Connected Smart Hardware
+              Built From First Principles
             </span>
           </h1>
 
           <p className="text-xs sm:text-base lg:text-lg dark:text-titanium-300 text-sand-charcoal/80 max-w-3xl mx-auto leading-relaxed mb-6 sm:mb-10 font-normal">
-            We don't build generic SaaS templates. AstriOrb engineers standalone consumer platforms, zero-knowledge financial privacy tools, clinical healthcare systems, and bespoke ergonomic smart wearables — built from first principles.
+            We don't build generic SaaS templates. AstriOrb engineers standalone consumer platforms, private personal finance apps, clinical healthcare systems, and rider tools that put Google Maps directions on your wrist.
           </p>
         </motion.div>
 
@@ -151,7 +151,7 @@ const ProductHeroSection = ({ activeCategory, onSelectCategory }) => {
                     <span>{cat.label}</span>
                     {cat.badge && (
                       <span
-                        className={`text-[9px] px-1.5 py-0.5 rounded font-mono uppercase tracking-tight shrink-0 border ${
+                        className={`lg:max-xl:hidden text-[9px] px-1.5 py-0.5 rounded font-mono uppercase tracking-tight shrink-0 border ${
                           isActive
                             ? 'bg-obsidian/20 text-obsidian border-obsidian/20 font-bold'
                             : 'dark:bg-titanium-950 dark:text-citron dark:border-citron/30 bg-sand-border/70 text-sand-charcoal/80 border-sand-border'

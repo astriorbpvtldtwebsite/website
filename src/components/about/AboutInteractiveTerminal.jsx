@@ -18,7 +18,7 @@ const commands = [
   { id: 'origin', label: 'company.origin()', desc: 'Kerala founding history & vision' },
   { id: 'leadership', label: 'founder.profile()', desc: 'Mohammed Hashim background' },
   { id: 'manifesto', label: 'tech.manifesto()', desc: 'Architectural laws & performance' },
-  { id: 'hardware', label: 'hardware.lab()', desc: 'Project ROW embedded IoT specs' },
+  { id: 'row', label: 'ride_on_watch.specs()', desc: 'Ride On Watch rider app' },
 ];
 
 const pipelineNodes = [
@@ -42,11 +42,11 @@ const pipelineNodes = [
   },
   {
     id: '03',
-    name: 'PROJECT ROW',
+    name: 'RIDE ON WATCH',
     color: 'text-laser-cyan',
-    desc: 'Bespoke Hardware Gadget + App in R&D',
-    badge: 'ESP32 BLE 5.0',
-    badgeMobile: 'ESP32 BLE',
+    desc: 'Google Maps Directions on Any Smartwatch',
+    badge: 'v1.0.0 Open Source',
+    badgeMobile: 'v1.0.0',
     badgeStyle: 'bg-laser-cyan/20 text-laser-cyan',
   },
   {
@@ -99,7 +99,8 @@ const AboutInteractiveTerminal = () => {
                     type="button"
                     key={cmd.id}
                     onClick={() => setActiveCmd(cmd.id)}
-                    aria-label={`Execute command ${cmd.label}: ${cmd.desc}`}
+                    aria-pressed={isActive}
+                    title={`${cmd.label}: ${cmd.desc}`}
                     className={`shrink-0 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg text-[11px] sm:text-xs font-mono transition-all cursor-pointer whitespace-nowrap ${isActive
                         ? 'bg-citron text-obsidian font-bold shadow-sm'
                         : 'dark:bg-titanium-800 bg-sand-border/70 dark:text-titanium-300 text-sand-charcoal/80 hover:text-citron'
@@ -180,7 +181,7 @@ const AboutInteractiveTerminal = () => {
                       - Entity Name: AstriOrb Pvt. Ltd. (Incorporated in Kerala, India)
                     </p>
                     <p>
-                      - Founding Vision: To establish a world-class, multi-product technology and hardware house rooted in Kerala’s high-literacy engineering talent pool.
+                      - Founding Vision: To establish a world-class, multi-product technology house rooted in Kerala’s high-literacy engineering talent pool.
                     </p>
                     <p>
                       - Philosophical Alignment: Modeled after legendary independent software institutions (Zoho, Google, Apple) rather than hourly body-shop service agencies.
@@ -204,7 +205,7 @@ const AboutInteractiveTerminal = () => {
                       - Prior Roles: Former Studio Head at Custodian Games Pvt. Ltd. (Kerala); Creative Consultant at Hopz Corp; Flutter Developer at Annolive (Bangalore); CTO at Cueroll — Premium Video &amp; Content Production Platform (Pattambi, Kerala).
                     </p>
                     <p className="text-laser-cyan font-bold">
-                      {'>'} ARCHITECTURAL GOVERNANCE: 100% of AstriOrb software and hardware designs are engineered under direct founder oversight.
+                      {'>'} ARCHITECTURAL GOVERNANCE: 100% of AstriOrb product designs are engineered under direct founder oversight.
                     </p>
                     <p className="text-citron">
                       {'>'} FOUNDER PORTFOLIO: <a href="https://hashim.astriorb.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-white transition-colors">https://hashim.astriorb.com</a>
@@ -230,20 +231,20 @@ const AboutInteractiveTerminal = () => {
                   </div>
                 )}
 
-                {activeCmd === 'hardware' && (
+                {activeCmd === 'row' && (
                   <div className="space-y-2">
-                    <p className="text-laser-cyan font-bold">{'>'} PHYSICAL-DIGITAL LAB // PROJECT ROW:</p>
+                    <p className="text-laser-cyan font-bold">{'>'} RIDE ON WATCH (ROW) // v1.0.0:</p>
                     <p>
-                      - Hardware Objective: Ambient tactile and peripheral visual navigation without distracting phone screen glances.
+                      - Objective: Google Maps turn-by-turn on any smartwatch or budget band, so riders keep their eyes on the road.
                     </p>
                     <p>
-                      - Embedded Architecture: Dual-core ESP32-S3 microcontroller running custom low-power C++ firmware.
+                      - Architecture: Flutter app with a native Kotlin notification listener and a headless guidance engine that runs with the app closed.
                     </p>
                     <p>
-                      - Communication Layer: Bluetooth LE 5.0 Low-Energy telemetry link between physical device and smartphone app.
+                      - Garage: interactive 3D bike with maintenance reminders and a GPS odometer. No account, no server.
                     </p>
                     <p className="text-citron font-bold">
-                      {'>'} HARDWARE PROTOTYPING & APP CO-DEVELOPMENT CURRENTLY ACTIVE IN KERALA LAB.
+                      {'>'} FINISHED AND WORKING ON REAL RIDES. FREE & OPEN SOURCE RELEASE COMING SOON.
                     </p>
                   </div>
                 )}
@@ -251,7 +252,7 @@ const AboutInteractiveTerminal = () => {
             </AnimatePresence>
 
             {/* Bottom Status Ticker */}
-            <div className="pt-4 border-t dark:border-white/10 border-sand-border flex flex-wrap items-center justify-between text-[11px] text-titanium-400 font-mono">
+            <div className="pt-4 border-t dark:border-white/10 border-sand-border flex flex-wrap items-center justify-between text-[11px] dark:text-titanium-400 text-sand-charcoal/75 font-mono">
               <span>Terminal Host: AstriOrb Production Node</span>
               <span className="text-citron">Interactive Shell Active</span>
             </div>

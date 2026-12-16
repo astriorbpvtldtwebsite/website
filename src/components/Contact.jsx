@@ -209,9 +209,9 @@ const Contact = () => {
                   <ItemIcon size={20} />
                 </div>
                 <div>
-                  <h4 className="text-xs font-mono text-light-subtext dark:text-tech-400 uppercase tracking-wider">
+                  <h3 className="text-xs font-mono text-light-subtext dark:text-tech-400 uppercase tracking-wider">
                     {item.title}
-                  </h4>
+                  </h3>
                   <p className="text-sm font-semibold text-light-text dark:text-white group-hover:text-brand-cyan transition-colors mt-0.5">
                     {item.info}
                   </p>

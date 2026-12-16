@@ -19,6 +19,7 @@ import {
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import SEO from '../components/SEO';
+import { blogPostMeta } from '../data/routeMeta';
 import SpotlightCard from '../components/SpotlightCard';
 import { getBlogPost, blogPosts } from '../data/blogPosts';
 
@@ -35,7 +36,7 @@ const BlogPost = () => {
     return (
       <>
         <Navbar />
-        <main className="min-h-screen pt-36 pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal flex items-center justify-center px-4">
+        <main id="main-content" className="min-h-screen pt-36 pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal flex items-center justify-center px-4">
           <div className="text-center max-w-md">
             <BookOpen className="w-12 h-12 mx-auto text-citron mb-4" />
             <h1 className="text-3xl font-bold font-mono mb-2">Dispatch Not Found</h1>
@@ -130,20 +131,13 @@ const BlogPost = () => {
   return (
     <>
       <SEO
-        title={`${post.title} | AstriOrb Dispatches`}
-        description={post.excerpt}
-        url={`/blog/${post.slug}`}
-        type="article"
-        publishedTime={post.date}
-        modifiedTime={post.date}
-        author={post.author?.name || 'Mohammed Hashim'}
-        keywords={post.tags?.join(', ')}
+        {...blogPostMeta(post)}
         schema={blogPostingSchema}
       />
 
       <Navbar />
 
-      <main className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-16 sm:pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
+      <main id="main-content" className="min-h-screen pt-24 sm:pt-28 md:pt-36 pb-16 sm:pb-20 dark:bg-obsidian bg-sand dark:text-white text-sand-charcoal overflow-hidden relative transition-colors duration-300">
         {/* Ambient Engineering Background */}
         <div className="absolute inset-0 bg-tech-grid opacity-25 pointer-events-none" />
         <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-citron-dim blur-[150px] pointer-events-none" />
@@ -249,7 +243,6 @@ const BlogPost = () => {
               <button
                 type="button"
                 onClick={handleCopyLink}
-                aria-label="Copy article link"
                 className="px-3 sm:px-3.5 py-1.5 rounded-xl text-xs font-mono dark:bg-titanium-800 bg-sand-border/70 border dark:border-white/10 border-sand-border dark:text-titanium-200 text-sand-charcoal hover:border-citron hover:text-citron transition-colors flex items-center gap-1.5 cursor-pointer"
               >
                 {copied ? <Check size={13} className="text-emerald-400" /> : <Copy size={13} />}
@@ -291,15 +284,15 @@ const BlogPost = () => {
                 </div>
                 <div className="space-y-1 sm:space-y-1.5">
                   <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                    <h4 className="text-sm sm:text-base font-bold font-mono dark:text-white text-sand-charcoal">
+                    <p className="text-sm sm:text-base font-bold font-mono dark:text-white text-sand-charcoal">
                       Mohammed Hashim
-                    </h4>
+                    </p>
                     <span className="text-[9px] sm:text-[10px] font-mono px-2 py-0.5 rounded-full bg-citron/15 text-citron font-bold">
                       Founder & Lead Architect
                     </span>
                   </div>
                   <p className="text-xs dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
-                    Computer Science Engineer and multi-domain software builder based in Kerala, India. Oversees all architecture across AstriOrb’s 5 proprietary software systems and embedded IoT hardware.
+                    Computer Science Engineer and multi-domain software builder based in Kerala, India. Oversees all architecture across AstriOrb’s 5 proprietary software products.
                   </p>
                   <div className="flex flex-wrap items-center gap-3 pt-0.5 sm:pt-1 text-[11px] sm:text-xs font-mono">
                     <Link to="/about" className="text-citron hover:underline">

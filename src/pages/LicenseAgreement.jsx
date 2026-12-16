@@ -5,17 +5,16 @@ import { ArrowLeft, Scale } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 
 const LicenseAgreement = () => {
     return (
         <>
             <SEO
-                title="License Agreement | AstriOrb"
-                description="Software End User License Agreement (EULA) for AstriOrb Pvt. Ltd. products."
-                url="/license"
+                {...pageMeta['/license']}
             />
             <Navbar />
-            <main className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
+            <main id="main-content" className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     {/* Back Link */}
                     <motion.div

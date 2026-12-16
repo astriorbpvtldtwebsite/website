@@ -5,17 +5,16 @@ import { ArrowLeft, FileText, Cloud, AlertCircle, ShieldAlert, CheckCircle, Data
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import SEO from '../components/SEO';
+import { pageMeta } from '../data/routeMeta';
 
 const FisclokTerms = () => {
     return (
         <>
             <SEO
-                title="Terms of Service - Fisclok | AstriOrb"
-                description="Terms of Service for Fisclok, a personal finance management app by AstriOrb Private Limited."
-                url="/fisclok/terms"
+                {...pageMeta['/fisclok/terms']}
             />
             <Navbar />
-            <main className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
+            <main id="main-content" className="min-h-screen bg-sand dark:bg-obsidian pt-28 pb-20 text-sand-charcoal dark:text-titanium-100 transition-colors duration-300 relative">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     {/* Back Link */}
                     <motion.div

@@ -33,9 +33,9 @@ const milestones = [
   },
   {
     year: '2026',
-    tag: 'HARDWARE EXPANSION & CLINICAL LABS',
-    title: 'IoT Prototyping & Flagship Seed Round',
-    desc: 'Broadened into physical-digital systems with Project ROW (ESP32 hardware gadget + mobile app). Clinical trials for DocCo. Actively presenting Tastory to venture funds.',
+    tag: 'RIDER TOOLS & CLINICAL LABS',
+    title: 'Ride On Watch & Flagship Seed Round',
+    desc: 'Built Ride On Watch, an Android app that puts Google Maps directions on any smartwatch, and finished its 1.0 release. Clinical trials for DocCo. Actively presenting Tastory to venture funds.',
     badge: 'Active Phase',
     badgeColor: 'text-citron border-citron/30 bg-citron/10',
     icon: Cpu,
@@ -44,7 +44,7 @@ const milestones = [
     year: 'BEYOND',
     tag: 'GLOBAL HORIZON',
     title: 'Scaling Kerala’s Premier Venture Studio',
-    desc: 'Global consumer rollout for Tastory, commercial production of Project ROW hardware gadgets, and expanding our multi-product software ecosystem worldwide.',
+    desc: 'Global consumer rollout for Tastory, the open-source release of Ride On Watch, and expanding our multi-product software ecosystem worldwide.',
     badge: 'Roadmap Target',
     badgeColor: 'text-laser-cyan border-laser-cyan/30 bg-laser-cyan/10',
     icon: Globe,
@@ -63,7 +63,7 @@ const CompanyMilestones = () => {
           The AstriOrb Evolution
         </h2>
         <p className="text-sm sm:text-lg dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
-          From late-night architectural whiteboarding in Kerala to live Google Play releases and physical IoT hardware prototyping.
+          From late-night architectural whiteboarding in Kerala to live Google Play releases and an open-source rider app.
         </p>
       </div>
 
@@ -98,9 +98,9 @@ const CompanyMilestones = () => {
                       </span>
                     </div>
 
-                    <h4 className="text-sm sm:text-lg font-bold font-mono dark:text-white text-sand-charcoal">
+                    <h3 className="text-sm sm:text-lg font-bold font-mono dark:text-white text-sand-charcoal">
                       {item.title}
-                    </h4>
+                    </h3>
 
                     <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
                       {item.desc}

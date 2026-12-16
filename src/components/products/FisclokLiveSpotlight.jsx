@@ -6,7 +6,6 @@ import {
   Lock,
   CheckCircle2,
   Layers,
-  Star,
   EyeOff,
   CloudOff,
   FileCheck2,
@@ -21,27 +20,27 @@ import SpotlightCard from '../SpotlightCard';
 const comparisons = [
   {
     icon: EyeOff,
-    title: 'Zero Surveillance vs Data Mining',
-    traditional: 'Forces phone/email account. Sells purchase habits to advertisers and credit brokerages.',
-    fisclok: 'Zero accounts, zero tracking SDKs. Raw financial records never leave your local physical device.',
+    title: 'No Tracking vs Data Mining',
+    traditional: 'Forces a phone or email account, and shares spending habits with advertisers and data brokers.',
+    fisclok: 'No account and no tracking SDKs. Your records stay on your phone unless you back them up to your own Drive.',
   },
   {
     icon: Zap,
-    title: '< 0.15ms C++ mmap vs Cloud Latency',
-    traditional: 'Sluggish SQL databases & remote server round-trips causing loading spinners on every entry.',
-    fisclok: 'Ultra-fast Tencent C++ MMKV engine directly on sandboxed flash memory with instant UI response.',
+    title: 'Offline & Instant vs Cloud Round-Trips',
+    traditional: 'Every entry waits on a remote server, with loading spinners and nothing working offline.',
+    fisclok: 'Everything is stored on the phone, so entries save instantly and the app works with no connection.',
   },
   {
     icon: DollarSign,
-    title: '100% Free Forever vs $60/yr Paywalls',
-    traditional: 'Locks loan tracking, custom categories, analytics, and CSV exports behind monthly subscriptions.',
-    fisclok: '100% Free & Open Guarantee. Unlimited categories, lend/borrow ledger, multi-currency, and full exports.',
+    title: 'Free vs Subscription Paywalls',
+    traditional: 'Locks loan tracking, analytics and CSV exports behind monthly subscriptions.',
+    fisclok: 'Free, with no subscription. Loan tracking, budgets, recurring payments, 12 currencies and CSV/JSON export are included.',
   },
   {
     icon: Database,
     title: 'You Own Your Data vs Cloud Lock-in',
     traditional: 'Trapped in proprietary cloud databases. If company pivots or servers crash, records are lost.',
-    fisclok: 'Offline-first disk storage. Direct-to-Drive encrypted backup where only you hold the decryption keys.',
+    fisclok: 'Your ledger lives on your phone. Export it any time, or back it up straight to your own Google Drive.',
   },
 ];
 
@@ -98,14 +97,9 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
                   <p className="text-xs sm:text-sm font-semibold text-emerald-400 font-mono mt-0.5">
                     {product.tagline}
                   </p>
-                  <div className="flex items-center gap-1 mt-1.5 text-xs text-amber-400 font-mono">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} size={12} className="fill-amber-400" />
-                    ))}
-                    <span className="text-[11px] dark:text-titanium-400 text-sand-charcoal/70 ml-1">
-                      (Play Store Verified)
-                    </span>
-                  </div>
+                  <p className="mt-1.5 text-[11px] font-mono dark:text-titanium-400 text-sand-charcoal/70">
+                    Free on Google Play · Android
+                  </p>
                 </div>
               </div>
 
@@ -121,7 +115,7 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
                     <span>ZERO USER TRACKING</span>
                   </div>
                   <p className="text-xs dark:text-titanium-300 text-sand-charcoal/80">
-                    No analytics SDKs, no advertising trackers, and no telemetry payloads. Your data never leaves your device.
+                    No analytics SDKs, no ad trackers and no telemetry. Your records stay on your phone unless you turn on Drive backup.
                   </p>
                 </div>
 
@@ -131,7 +125,7 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
                     <span>OPTIONAL DRIVE BACKUP</span>
                   </div>
                   <p className="text-xs dark:text-titanium-300 text-sand-charcoal/80">
-                    Backup is off by default. When enabled, syncs directly to your private Google Drive AppData folder — never our servers.
+                    Off by default. When you connect it, FISCLOK saves a backup file to your own Google Drive, never to our servers.
                   </p>
                 </div>
               </div>
@@ -175,6 +169,13 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
                 <ExternalLink size={12} className="opacity-70" />
               </a>
 
+              <Link
+                to={product.pageUrl}
+                className="w-full sm:w-auto px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl text-xs font-mono font-semibold dark:bg-titanium-800 bg-white border dark:border-white/10 border-sand-border dark:text-white text-sand-charcoal hover:border-emerald-400 hover:text-emerald-400 transition-colors flex items-center justify-center gap-2"
+              >
+                <span>EXPLORE FISCLOK</span>
+              </Link>
+
               <button
                 type="button"
                 onClick={() => onOpenBlueprintModal(product)}
@@ -202,7 +203,7 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
             </div>
           </div>
 
-          {/* Right Column: Zero-Knowledge Security Architecture Console */}
+          {/* Right Column: how and where FISCLOK stores data (checked against the app's code) */}
           <div className="lg:col-span-6 dark:bg-titanium-950 bg-white rounded-2xl border dark:border-white/10 border-sand-border p-3.5 sm:p-6 lg:p-8 flex flex-col justify-between shadow-md">
             <div>
               {/* Header */}
@@ -210,11 +211,11 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-emerald-400 shrink-0" />
                   <span className="text-[11px] sm:text-xs font-mono font-bold dark:text-white text-sand-charcoal uppercase">
-                    ZERO-KNOWLEDGE MMKV VAULT // SPECS
+                    ON-DEVICE STORAGE // SPECS
                   </span>
                 </div>
                 <span className="self-start sm:self-auto text-[9px] sm:text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/25 whitespace-nowrap">
-                  AUDITED DEVICE ISOLATION
+                  NO ACCOUNT NEEDED
                 </span>
               </div>
 
@@ -222,54 +223,54 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
               <div className="grid grid-cols-2 gap-2 sm:gap-3 mb-6">
                 <div className="p-2.5 sm:p-3.5 rounded-xl dark:bg-titanium-900 bg-sand-border/30 border dark:border-white/5 border-sand-border">
                   <span className="text-[9px] sm:text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/60 block mb-1">
-                    <span className="sm:hidden">NET FOOTPRINT</span>
-                    <span className="hidden sm:inline">OUTBOUND NETWORK FOOTPRINT</span>
+                    <span className="sm:hidden">OUR SERVERS</span>
+                    <span className="hidden sm:inline">ASTRIORB SERVERS</span>
                   </span>
                   <span className="text-xs sm:text-sm font-mono font-bold text-emerald-400 flex items-center gap-1">
                     <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
-                    0.00 KB
+                    None
                   </span>
                   <span className="text-[9px] sm:text-[10px] dark:text-titanium-400 text-sand-charcoal/60 font-mono mt-0.5 block truncate">
-                    Air-gapped isolation
+                    No sync server, no account
                   </span>
                 </div>
 
                 <div className="p-2.5 sm:p-3.5 rounded-xl dark:bg-titanium-900 bg-sand-border/30 border dark:border-white/5 border-sand-border">
                   <span className="text-[9px] sm:text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/60 block mb-1">
-                    <span className="sm:hidden">RUNTIME ENGINE</span>
-                    <span className="hidden sm:inline">PERSISTENCE RUNTIME</span>
+                    <span className="sm:hidden">STORAGE</span>
+                    <span className="hidden sm:inline">STORAGE ENGINE</span>
                   </span>
                   <span className="text-xs sm:text-sm font-mono font-bold text-citron truncate block">
-                    MMKV C++ mmap
+                    MMKV
                   </span>
                   <span className="text-[9px] sm:text-[10px] dark:text-titanium-400 text-sand-charcoal/60 font-mono mt-0.5 block truncate">
-                    &lt; 0.15ms local I/O
+                    Encrypted, on your phone
                   </span>
                 </div>
 
                 <div className="p-2.5 sm:p-3.5 rounded-xl dark:bg-titanium-900 bg-sand-border/30 border dark:border-white/5 border-sand-border">
                   <span className="text-[9px] sm:text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/60 block mb-1">
-                    <span className="sm:hidden">ENCRYPTION</span>
-                    <span className="hidden sm:inline">CIPHER ENCRYPTION</span>
+                    <span className="sm:hidden">ADS & TRACKING</span>
+                    <span className="hidden sm:inline">ADS & ANALYTICS SDKs</span>
                   </span>
                   <span className="text-xs sm:text-sm font-mono font-bold dark:text-white text-sand-charcoal block">
-                    AES-256-GCM
+                    0
                   </span>
                   <span className="text-[9px] sm:text-[10px] dark:text-titanium-400 text-sand-charcoal/60 font-mono mt-0.5 block truncate">
-                    Hardware Keystore
+                    No ads, no analytics
                   </span>
                 </div>
 
                 <div className="p-2.5 sm:p-3.5 rounded-xl dark:bg-titanium-900 bg-sand-border/30 border dark:border-white/5 border-sand-border">
                   <span className="text-[9px] sm:text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/60 block mb-1">
-                    <span className="sm:hidden">APK SIZE</span>
-                    <span className="hidden sm:inline">PACKAGE FOOTPRINT</span>
+                    <span className="sm:hidden">PRICE</span>
+                    <span className="hidden sm:inline">PRICE</span>
                   </span>
                   <span className="text-xs sm:text-sm font-mono font-bold text-emerald-400 block">
-                    &lt; 14.5 MB APK
+                    Free
                   </span>
                   <span className="text-[9px] sm:text-[10px] dark:text-titanium-400 text-sand-charcoal/60 font-mono mt-0.5 block truncate">
-                    0 trackers
+                    No subscription
                   </span>
                 </div>
               </div>
@@ -277,7 +278,7 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
               {/* Cryptographic Execution Pipeline */}
               <div className="space-y-2.5 mb-6">
                 <span className="text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/60 uppercase tracking-wider block">
-                  CRYPTOGRAPHIC STORAGE PIPELINE // ON-DEVICE FLOW
+                  WHERE YOUR DATA GOES
                 </span>
 
                 <div className="p-3 rounded-xl dark:bg-titanium-900/80 bg-sand-border/30 border dark:border-white/5 border-sand-border space-y-1.5">
@@ -286,11 +287,11 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
                       01
                     </div>
                     <span className="font-semibold dark:text-white text-sand-charcoal">
-                      Local Memory-Mapped Storage (MMKV)
+                      Stored on your phone (MMKV)
                     </span>
                   </div>
                   <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 pl-7.5">
-                    Utilizes Tencent's high-efficiency C++ mmap engine directly on sandboxed internal storage, bypassing standard SQL overhead.
+                    Your ledger lives in MMKV, a fast key-value store, inside the app's private storage. It works fully offline.
                   </p>
                 </div>
 
@@ -300,11 +301,11 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
                       02
                     </div>
                     <span className="font-semibold dark:text-white text-sand-charcoal">
-                      Hardware Keystore Enclave Encryption
+                      Encrypted at rest, no server copy
                     </span>
                   </div>
                   <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 pl-7.5">
-                    AES-256-GCM master keys are stored exclusively inside the device's Hardware Security Module (HSM) — inaccessible to root or external apps.
+                    The MMKV store is encrypted on the device. There is no FISCLOK server, so there is no copy of your data for us to read or lose.
                   </p>
                 </div>
 
@@ -314,11 +315,11 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
                       03
                     </div>
                     <span className="font-semibold dark:text-white text-sand-charcoal">
-                      Direct-to-Drive Zero-Knowledge Sync
+                      Optional backup to your own Google Drive
                     </span>
                   </div>
                   <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 pl-7.5">
-                    When user opts into cloud backup, encrypted ciphertext is committed directly to the user's Google Drive via scoped tokens. Zero AstriOrb relay servers.
+                    If you connect Drive, FISCLOK saves a readable JSON backup to your own Drive, using a permission limited to files it creates. Nothing passes through AstriOrb.
                   </p>
                 </div>
               </div>
@@ -328,9 +329,9 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
             <div className="pt-4 mt-6 border-t dark:border-white/10 border-sand-border flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono dark:text-titanium-400 text-sand-charcoal/60">
               <span className="flex items-center gap-1.5">
                 <FileCheck2 size={13} className="text-emerald-400" />
-                <span>Exodus Privacy Audit: 0 Trackers Detected</span>
+                <span>No account, no ads, no analytics</span>
               </span>
-              <span className="text-emerald-400 font-bold">100% Free & Open Privacy Standard</span>
+              <span className="text-emerald-400 font-bold">Free on Google Play</span>
             </div>
           </div>
         </div>
@@ -341,14 +342,14 @@ const FisclokLiveSpotlight = ({ product, onOpenBlueprintModal }) => {
             <div>
               <div className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-emerald-400 uppercase tracking-widest mb-1">
                 <ShieldCheck size={14} />
-                <span>COMPETITIVE ARCHITECTURE AUDIT</span>
+                <span>COMPARED WITH TYPICAL FINANCE APPS</span>
               </div>
               <h3 className="text-lg sm:text-2xl font-bold dark:text-white text-sand-charcoal tracking-tight font-mono">
-                Why FISCLOK Outperforms Traditional Finance Apps
+                How FISCLOK is different
               </h3>
             </div>
             <span className="text-xs font-mono dark:text-titanium-400 text-sand-charcoal/70">
-              No Subscriptions • No Cloud Surveillance • Zero Bloat
+              No subscription • No account • No ads
             </span>
           </div>
 

@@ -270,9 +270,9 @@ const About = () => {
                   <div className="w-12 h-12 rounded-xl bg-titanium-800 border border-white/10 text-citron flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h4 className="text-lg font-bold text-white mb-2 font-mono">
+                  <h3 className="text-lg font-bold text-white mb-2 font-mono">
                     {title}
-                  </h4>
+                  </h3>
                   <p className="text-xs sm:text-sm text-titanium-300 leading-relaxed font-normal">
                     {description}
                   </p>
