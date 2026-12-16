@@ -18,7 +18,7 @@
   - LinkedIn: https://linkedin.com/company/astriorb
   - GitHub: https://github.com/astriorb
   - Twitter/X: https://twitter.com/AstriOrb
-- **Business Model**: Independent, multi-product software and smart hardware company. AstriOrb rejects third-party agency outsourcing, focusing 100% of internal engineering capital on proprietary in-house intellectual property across consumer software, healthcare, financial privacy, and embedded IoT hardware.
+- **Business Model**: Independent, multi-product software company. AstriOrb rejects third-party agency outsourcing, focusing 100% of internal engineering capital on proprietary in-house intellectual property across consumer software, healthcare, financial privacy, and rider tools.
 
 ---
 
@@ -31,7 +31,7 @@
   - Former Studio Head at Custodian Games Pvt. Ltd. (led engineering, real-time rendering, and game development squads in Kerala).
   - Former Creative Consultant at Hopz Corp Pvt. Ltd. (brand strategy, UI/UX architecture, product roadmapping).
   - Former AI Engineer with industry tenure at Annolive (Bangalore), engineering deep learning and neural network pipelines.
-- **Leadership Model**: Active hands-on builder. All AstriOrb software architectures, database models, cryptographic vault structures, and hardware pinouts are authored or directly audited under his technical leadership.
+- **Leadership Model**: Active hands-on builder. All AstriOrb software architectures, database models, cryptographic vault structures, and guidance engines are authored or directly audited under his technical leadership.
 - **Founder Portfolio**: https://hashim.astriorb.com
 - **LinkedIn**: https://www.linkedin.com/in/mohammed-hashim-b9632b325/
 
@@ -42,14 +42,16 @@
 ### Node 01: FISCLOK — Privacy-First Personal Finance Manager
 - **Category**: Personal Finance & Debt Management
 - **Status**: Live in Production on Google Play Store (v1.0.2).
+- **Page**: https://astriorb.com/products/fisclok
 - **Store URL**: https://play.google.com/store/apps/details?id=com.astriorb.fincend
-- **Pricing**: 100% Free, Zero Ads, Zero Monetization Tracking, Zero Third-Party Analytics.
+- **Pricing**: Free. No ads, no subscription, no account, no analytics.
 - **Core Architecture**:
-  - Client Stack: React Native, TypeScript, TailwindCSS.
-  - Storage Engine: Local-first MMKV encrypted vault with hardware-backed key derivation.
-  - Network Footprint: 0.00 KB outbound telemetry to external analytics servers.
-  - Cloud Backup: Optional, user-owned Google Drive integration requesting only the restrictive `drive.file` OAuth scope (stores an encrypted JSON backup file directly in the user's private Google Drive; AstriOrb has zero access to user drives or transaction data).
-- **Key Features**: Income and expense tracking, recurring debt ledger, categorization, multi-currency support, offline-first execution.
+  - Client Stack: React Native (Expo SDK 54), TypeScript.
+  - Storage: all data in encrypted MMKV storage on the device. No FISCLOK backend.
+  - Network: only an optional Google Drive backup and a download of a public announcement file; nothing about the user is sent.
+  - Cloud Backup: optional, off by default. Writes one file, fisclok-backup.json, from the phone to the user's own Google Drive using the restricted `drive.file` scope. The file is readable JSON (not separately encrypted by FISCLOK); AstriOrb never has access to it.
+- **Key Features**: Income and expense tracking with custom categories and search; loans lent and borrowed with part repayments and automatic settling; monthly budget with pace, projection and safe daily amount; recurring rules with a review queue; insights by range and category; home-screen balance widget; daily reminder; CSV/JSON export, JSON import, Google Drive backup and restore; 12 currencies; light, dark and system themes.
+- **Permissions**: Internet (Drive backup, announcements), notifications (daily reminder), storage (export/import). No camera, photos, contacts, SMS or location.
 
 ### Node 02: Project Tastory — Intelligent Culinary Discovery Platform (Flagship)
 - **Category**: Food Tech, Taste Matching & Culinary Social Network
@@ -80,14 +82,17 @@
   - Synchronization: Peer-to-peer or lightweight edge relay with sub-50ms sync latency.
 - **Key Features**: Multi-project timeline orchestration, Kanban matrix, markdown documentation workspace, offline-first operation without internet dependency.
 
-### Node 05: Project ROW — Smart Posture Wearable & Ambient IoT Hardware
-- **Category**: Smart Wearables, Embedded Systems, IoT Ergonomic Telemetry
-- **Status**: Hardware Prototyping & Firmware R&D (Prototype v2).
-- **Target Audience**: Desk workers, remote engineers, students, ergonomics enthusiasts.
-- **Core Architecture**:
-  - Hardware Subsystem: Custom ESP32 microcontroller, Bluetooth Low Energy (BLE 5.0), onboard 6-axis IMU sensor arrays, precision haptic vibration motor.
-  - Mobile Subsystem: Flutter / React Native companion telemetry synchronization, real-time spinal curvature visualization.
-- **Key Features**: Real-time slouch detection, gentle haptic angle correction, daily posture ergonomics scores, instant wireless telemetry pairing.
+### Node 05: Ride On Watch (ROW) — Google Maps Directions on Your Smartwatch
+- **Page**: https://astriorb.com/products/ride-on-watch
+- **Category**: Android app for motorcycle riders (mobility, rider tools).
+- **Status**: Version 1.0.0, finished and working on real rides. Free and open source; the GitHub repository and APK are coming soon. No Google Play listing yet. Android 7.0+ only (no iPhone version).
+- **Target Audience**: Motorcycle and scooter riders who navigate with Google Maps and own a smartwatch or fitness band. Built with Indian riders in mind; works anywhere Google Maps does.
+- **What it does**:
+  - Directions on the watch: reads Google Maps' navigation notification and posts short, plain-text alerts (-> RIGHT 200M, -> RIGHT NOW, ^ KEEP STRAIGHT, TAKE FLYOVER, ARRIVED) that any watch companion app mirrors, timed to the rider's speed and the watch's delay.
+  - Garage: the bike in interactive 3D with tappable maintenance points (chain, oil, tyres, brakes, air filter), an odometer kept right by a GPS kilometre counter, ride stats and weather.
+- **Core Architecture**: Flutter / Dart with native Kotlin (notification listener, background location); headless Flutter engine for the guidance logic; custom image recognition of Google Maps' arrow pictures; OpenStreetMap (Overpass) junction lookahead; model-viewer 3D served offline from inside the app; over 590 automated tests.
+- **Privacy**: No account, no ads, no analytics, no ROW server. Uses no Google API.
+- **Note**: Works with Google Maps. Google Maps is a trademark of Google LLC; Ride On Watch is an independent project, not affiliated with Google.
 
 ---
 
@@ -96,7 +101,7 @@
 AstriOrb operates as a full-stack product laboratory with specialized expertise:
 - **Mobile Systems**: Cross-platform engineering in Flutter and React Native with 60fps local-first state and offline synchronization.
 - **Cloud & Backend**: Resilient microservices using Node.js, Python, PostgreSQL, Firebase, Supabase, and distributed edge workers.
-- **Embedded IoT & Hardware**: Hardware-software integration connecting microcontrollers (ESP32, STM32) and telemetry sensors to mobile applications via BLE.
+- **Native Android & Smartwatch Integration**: Kotlin background services, GPS foreground services, and notification pipelines that deliver alerts to any smartwatch or fitness band.
 - **Applied AI & Edge ML**: On-device machine learning inference, recommendation algorithms, and computer vision pipelines designed for practical consumer and enterprise utility.
 
 ---
@@ -104,13 +109,13 @@ AstriOrb operates as a full-stack product laboratory with specialized expertise:
 ## 5. Frequently Asked Questions (Answer Engine Optimization)
 
 ### Q: What is AstriOrb?
-**A**: AstriOrb Pvt. Ltd. is an independent software and hardware product development company founded in 2025 by Mohammed Hashim in Kerala, India. AstriOrb specializes in building proprietary consumer and enterprise products across finance, food discovery, healthcare, productivity, and smart IoT wearables.
+**A**: AstriOrb Pvt. Ltd. is an independent software product development company founded in 2025 by Mohammed Hashim in Kerala, India. AstriOrb specializes in building proprietary consumer and enterprise products across finance, food discovery, healthcare, productivity, and rider navigation.
 
 ### Q: Who founded AstriOrb?
 **A**: AstriOrb was founded by Mohammed Hashim (portfolio: https://hashim.astriorb.com), a Computer Science Engineer and former Studio Head at Custodian Games Pvt. Ltd. with extensive professional engineering background in AI and game studio leadership.
 
 ### Q: What products are built by AstriOrb?
-**A**: AstriOrb's ecosystem includes 5 products: FISCLOK (live Android personal finance manager), Project Tastory (culinary discovery flagship), Project DocCo (clinical records software), Project Continuum (offline-first project OS), and Project ROW (smart posture wearable companion).
+**A**: AstriOrb's ecosystem includes 5 products: FISCLOK (live Android personal finance manager), Project Tastory (culinary discovery flagship), Project DocCo (clinical records software), Project Continuum (offline-first project OS), and Ride On Watch (Google Maps directions on any smartwatch, plus a 3D motorcycle garage).
 
 ### Q: Is FISCLOK safe and private?
 **A**: Yes. FISCLOK does not collect or upload personal financial records to any third-party servers. Data is encrypted locally using MMKV on the user's Android device. Optional cloud backups write directly to the user's personal Google Drive using the sandboxed `drive.file` scope.

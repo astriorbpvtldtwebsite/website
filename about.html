@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F1ECE6" />
+  <title data-rh="true">About AstriOrb Pvt. Ltd. | Multi-Product Venture Studio</title>
+
+  <!-- Immediate Theme Initialization to prevent splash/page FOUT (Auto system theme with light fallback) -->
+  <script type="text/javascript">
+    (function () {
+      var theme = 'light';
+      try {
+        var savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          theme = savedTheme;
+        } else if (window.matchMedia) {
+          if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            theme = 'dark';
+          } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+            theme = 'light';
+          }
+        }
+      } catch (e) {
+        theme = 'light';
+      }
+      try {
+        document.documentElement.classList.remove('light', 'dark');
+        document.documentElement.classList.add(theme);
+        var metaThemeColor = document.querySelector('meta[name="theme-color"]');
+        if (metaThemeColor) {
+          metaThemeColor.setAttribute('content', theme === 'dark' ? '#071616' : '#F1ECE6');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- SPA redirect script for GitHub Pages -->
+  <script type="text/javascript">
+    (function (l) {
+      if (l.search[1] === '/') {
+        var decoded = l.search.slice(1).split('&').map(function (s) {
+          return s.replace(/~and~/g, '&')
+        }).join('?');
+        window.history.replaceState(null, null,
+          l.pathname.slice(0, -1) + decoded + l.hash
+        );
+      }
+    }(window.location))
+  </script>
+
+
+  <!-- Favicons and Search Engine Icons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="manifest" href="/manifest.json" />
+
+  <meta data-rh="true" name="description" content="AstriOrb Pvt. Ltd. is an independent software company founded in Kerala, India by Mohammed Hashim. Read our founding thesis, our divisions and our milestones." />
+  <meta data-rh="true" name="keywords"
+    content="AstriOrb, IT company, software engineering, product development, FISCLOK, Tastory, DocCo, Continuum, Ride On Watch, ROW, Flutter, React Native, Android apps, Mohammed Hashim, Kerala" />
+  <meta data-rh="true" name="author" content="AstriOrb Pvt. Ltd." />
+  <meta data-rh="true" name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="language" content="English" />
+  <meta name="revisit-after" content="7 days" />
+  <meta name="rating" content="general" />
+
+  <meta data-rh="true" property="og:title" content="About AstriOrb Pvt. Ltd. | Multi-Product Venture Studio" />
+  <meta data-rh="true" property="og:description" content="AstriOrb Pvt. Ltd. is an independent software company founded in Kerala, India by Mohammed Hashim. Read our founding thesis, our divisions and our milestones." />
+  <meta data-rh="true" property="og:type" content="website" />
+  <meta data-rh="true" property="og:url" content="https://astriorb.com/about" />
+  <meta data-rh="true" property="og:image" content="https://astriorb.com/og/og-default.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta data-rh="true" property="og:image:alt" content="About AstriOrb Pvt. Ltd. | Multi-Product Venture Studio" />
+  <meta data-rh="true" property="og:site_name" content="AstriOrb" />
+  <meta data-rh="true" property="og:locale" content="en_US" />
+
+  <meta data-rh="true" name="twitter:card" content="summary_large_image" />
+  <meta data-rh="true" name="twitter:title" content="About AstriOrb Pvt. Ltd. | Multi-Product Venture Studio" />
+  <meta data-rh="true" name="twitter:description" content="AstriOrb Pvt. Ltd. is an independent software company founded in Kerala, India by Mohammed Hashim. Read our founding thesis, our divisions and our milestones." />
+  <meta data-rh="true" name="twitter:site" content="@AstriOrb" />
+  <meta data-rh="true" name="twitter:creator" content="@AstriOrb" />
+  <meta data-rh="true" name="twitter:image" content="https://astriorb.com/og/og-default.png" />
+  <meta data-rh="true" name="twitter:image:alt" content="About AstriOrb Pvt. Ltd. | Multi-Product Venture Studio" />
+
+  <link data-rh="true" rel="canonical" href="https://astriorb.com/about" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    media="print" onload="this.media='all'" />
+
+  <!-- Plausible Analytics - Privacy-friendly, GDPR compliant -->
+  <script defer data-domain="astriorb.com" src="https://plausible.io/js/script.js"></script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "AstriOrb Pvt. Ltd.",
+      "alternateName": "AstriOrb",
+      "url": "https://astriorb.com",
+      "logo": "https://astriorb.com/logo.png",
+      "description": "An independent product engineering company building high-impact software applications across finance, food discovery, healthcare, productivity, and rider navigation.",
+      "slogan": "Engineering High-Impact Proprietary Software Products",
+      "foundingDate": "2025",
+      "email": "support@astriorb.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://linkedin.com/company/astriorb",
+        "https://twitter.com/astriorb",
+        "https://github.com/astriorb"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Mohammed Hashim",
+        "jobTitle": "Founder & Lead Architect",
+        "url": "https://hashim.astriorb.com",
+        "sameAs": [
+          "https://hashim.astriorb.com",
+          "https://www.linkedin.com/in/mohammed-hashim-b9632b325/"
+        ]
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "Investor Relations",
+          "email": "hashim@astriorb.com"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Customer Support",
+          "email": "support@astriorb.com"
+        }
+      ],
+      "knowsAbout": [
+        "Software Engineering",
+        "Mobile App Development",
+        "Cloud Architecture",
+        "Android & Smartwatch Integration",
+        "Applied AI & ML",
+        "Product Engineering"
+      ],
+      "areaServed": {
+        "@type": "Place",
+        "name": "Worldwide"
+      }
+    }
+    </script>
+
+  <!-- WebSite Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "AstriOrb",
+      "url": "https://astriorb.com",
+      "description": "Engineering High-Impact Proprietary Software Products",
+      "publisher": {
+        "@type": "Organization",
+        "name": "AstriOrb Pvt. Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://astriorb.com/logo.png"
+        }
+      }
+    }
+    </script>
+
+  <!-- Breadcrumb Schema -->
+  <!-- FAQ Schema -->
+  <!-- Service Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "AstriOrb Pvt. Ltd.",
+      "url": "https://astriorb.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Mohammed Hashim",
+        "url": "https://hashim.astriorb.com"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Core Technical Capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "High-Performance Mobile Systems",
+              "description": "Cross-platform mobile applications engineered in Flutter and React Native with 60fps local-first state and offline synchronization."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cloud Backend & Scalable APIs",
+              "description": "Resilient serverless and microservices architectures using Node.js, Python, PostgreSQL, Firebase, and distributed edge workers."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Native Android & Smartwatch Integration",
+              "description": "Native Kotlin background services, GPS foreground services and notification pipelines that deliver alerts to any smartwatch or fitness band."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Applied AI & Edge Intelligence",
+              "description": "On-device intelligence, NLP recommendation pipelines, and vision models designed for real-world user utility."
+            }
+          }
+        ]
+      }
+    }
+  </script>
+
+  <!-- Founder Person Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mohammed Hashim",
+      "url": "https://hashim.astriorb.com",
+      "jobTitle": "Founder & Lead Architect",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "AstriOrb Pvt. Ltd.",
+        "url": "https://astriorb.com"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Computer Science Engineering"
+      },
+      "sameAs": [
+        "https://hashim.astriorb.com",
+        "https://www.linkedin.com/in/mohammed-hashim-b9632b325/"
+      ],
+      "knowsAbout": ["Flutter", "React Native", "Firebase", "React", "Node.js", "TypeScript", "Embedded Systems", "Artificial Intelligence"],
+      "description": "Computer Science Engineer, Founder & Lead Architect at AstriOrb. Former Studio Head at Custodian Games, Creative Consultant at Hopz Corp, and AI engineer with industry background at Annolive (Bangalore). Leads architecture across AstriOrb's proprietary software portfolio."
+    }
+  </script>
+
+  <!-- Speakable Schema for Voice Search -->
+  <!-- Software Applications & Product Schemas (GEO / AIO / Rich Snippets) -->
+  <script type="module" crossorigin src="/assets/index.CEOObg-n.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/vendor-misc.g1P0eTvl.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-react.UKMVIycI.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-helmet.GAHb9ckU.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-router.C81cIUut.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-framer-motion.BiC4Ipi6.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-lucide.ngAc8dZE.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-icons.CSJHH3TO.js">
+  <link rel="stylesheet" crossorigin href="/assets/index.D9X22cl9.css">
+</head>
+
+<body>
+  <div id="root"></div>
+  <noscript>
+    <div style="max-width:860px;margin:0 auto;padding:2.5rem 1.5rem;font-family:Inter,sans-serif;color:#0f172a;background:#ffffff;line-height:1.6;">
+      <nav aria-label="Site"><ul><li><a href="/">Home</a></li><li><a href="/products">Products</a></li><li><a href="/products/fisclok">FISCLOK</a></li><li><a href="/products/ride-on-watch">Ride On Watch</a></li><li><a href="/about">About</a></li><li><a href="/blog">Blog</a></li><li><a href="/careers">Careers</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+      <main>
+        <article>
+          <h1>About AstriOrb Pvt. Ltd.</h1>
+          <p>AstriOrb Pvt. Ltd. is an independent software company founded in Kerala, India by Mohammed Hashim. Read our founding thesis, our divisions and our milestones.</p>
+          
+        </article>
+      </main>
+      <footer>
+        <ul><li><a href="/privacy-policy">Privacy policy</a></li><li><a href="/terms">Terms of service</a></li><li><a href="/license">License agreement</a></li><li><a href="/gdpr">GDPR compliance</a></li><li><a href="/fisclok/privacy-policy/">FISCLOK privacy policy</a></li><li><a href="/fisclok/terms/">FISCLOK terms</a></li></ul>
+        <p>AstriOrb Pvt. Ltd., Kerala, India. <a href="https://astriorb.com/">astriorb.com</a></p>
+      </footer>
+    </div>
+  </noscript>
+
+  <!-- Fix for iOS Safari viewport height -->
+  <script>
+    // Set CSS variable for actual viewport height
+    function setVH() {
+      let vh = window.innerHeight * 0.01;
+      document.documentElement.style.setProperty('--vh', `${vh}px`);
+    }
+    setVH();
+    window.addEventListener('resize', setVH);
+    window.addEventListener('orientationchange', setVH);
+  </script>
+</body>
+
+</html>

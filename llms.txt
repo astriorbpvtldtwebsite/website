@@ -1,22 +1,22 @@
 # AstriOrb
 
-> AstriOrb Pvt. Ltd. is an independent software and hardware product engineering company founded in 2025 by Mohammed Hashim in Kerala, India. AstriOrb builds high-impact proprietary software products and smart hardware innovations across finance, culinary discovery, healthcare, productivity, and smart wearables.
+> AstriOrb Pvt. Ltd. is an independent software product engineering company founded in 2025 by Mohammed Hashim in Kerala, India. AstriOrb builds high-impact proprietary software products across finance, culinary discovery, healthcare, productivity, and rider navigation.
 
 For the exhaustive single-file context dossier for LLMs, RAG, and AI agents, see [llms-full.txt](https://astriorb.com/llms-full.txt).
 
 ## Core Pages
-- [Products](https://astriorb.com/products): AstriOrb portfolio of 5 product nodes (FISCLOK, Tastory, DocCo, Continuum, Project ROW).
+- [Products](https://astriorb.com/products): AstriOrb portfolio of 5 product nodes (FISCLOK, Tastory, DocCo, Continuum, Ride On Watch).
 - [About](https://astriorb.com/about): Founding story, leadership pedigree, and 100% in-house IP engineering model.
-- [Careers](https://astriorb.com/careers): Autonomous engineering squad, culture pillars, and open roles in mobile, web, and hardware.
-- [Contact](https://astriorb.com/contact): Direct investor relations (Tastory seed round) and clinical/hardware partnership channels.
+- [Careers](https://astriorb.com/careers): Autonomous engineering squad, culture pillars, and open roles in engineering, clinical research, and growth.
+- [Contact](https://astriorb.com/contact): Direct investor relations (Tastory seed round) clinical partnership, and product support channels.
 - [Blog](https://astriorb.com/blog): Technical dispatches, engineering architecture logs, and founder dispatches.
 
 ## Product Nodes
-- [FISCLOK](https://play.google.com/store/apps/details?id=com.astriorb.fincend): Zero-knowledge encrypted personal finance manager for Android (v1.0.2 on Google Play Store).
+- [FISCLOK](https://astriorb.com/products/fisclok): Free personal finance app for Android (v1.0.2 on Google Play). Tracks spending, money lent and borrowed, budgets and recurring payments. No account, no ads; data stays on the phone with optional backup to the user's own Google Drive. Play Store: https://play.google.com/store/apps/details?id=com.astriorb.fincend
 - [Project Tastory](https://astriorb.com/products): Flagship intelligent culinary discovery and taste-matching platform (Flutter / Firebase).
 - [Project DocCo](https://astriorb.com/products): Clinical workflow and medical records suite (HIPAA/GDPR aligned).
 - [Project Continuum](https://astriorb.com/products): Offline-first project orchestration suite with reactive CRDT synchronization.
-- [Project ROW](https://astriorb.com/products): Smart posture wearable device and companion mobile telemetry app with ESP32 BLE.
+- [Ride On Watch (ROW)](https://astriorb.com/products/ride-on-watch): Free, open-source Android app for motorcycle riders. Sends Google Maps' turn-by-turn directions to any smartwatch or fitness band as short alerts, plus a 3D garage with maintenance reminders and a GPS odometer. Version 1.0.0. Works with Google Maps; not affiliated with Google.
 
 ## Leadership
 - **Mohammed Hashim**: Founder & Lead Architect. Computer Science Engineer, former Studio Head at Custodian Games Pvt. Ltd., Creative Consultant at Hopz Corp Pvt. Ltd., and AI engineer with industry tenure at Annolive (Bangalore).
