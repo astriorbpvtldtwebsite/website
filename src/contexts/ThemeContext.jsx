@@ -1,4 +1,6 @@
-import { createContext, useContext, useState, useEffect } from 'react';
+import { createContext, useContext, useState, useEffect, useRef } from 'react';
+import { flushSync } from 'react-dom';
+import { runSymbioteTransition } from '../utils/symbioteTransition';
 
 const ThemeContext = createContext();
 
@@ -28,6 +30,17 @@ const readSavedTheme = () => {
   }
 };
 
+const applyThemeToDocument = (theme) => {
+  const root = window.document.documentElement;
+  root.classList.remove('light', 'dark');
+  root.classList.add(theme);
+
+  const metaThemeColor = document.querySelector('meta[name="theme-color"]');
+  if (metaThemeColor) {
+    metaThemeColor.setAttribute('content', theme === 'light' ? '#F1ECE6' : '#071616');
+  }
+};
+
 export const ThemeProvider = ({ children }) => {
   const [theme, setTheme] = useState(() => {
     try {
@@ -41,16 +54,14 @@ export const ThemeProvider = ({ children }) => {
     return getSystemTheme();
   });
 
+  // The theme the page actually shows right now. A toggle reads it at the moment the
+  // change runs (not at click time), so fast repeated clicks still alternate correctly.
+  const themeRef = useRef(theme);
+
   // Apply theme classes and meta theme-color to document
   useEffect(() => {
-    const root = window.document.documentElement;
-    root.classList.remove('light', 'dark');
-    root.classList.add(theme);
-
-    const metaThemeColor = document.querySelector('meta[name="theme-color"]');
-    if (metaThemeColor) {
-      metaThemeColor.setAttribute('content', theme === 'light' ? '#F1ECE6' : '#071616');
-    }
+    themeRef.current = theme;
+    applyThemeToDocument(theme);
   }, [theme]);
 
   // Listen to live OS system theme preference changes
@@ -91,15 +102,22 @@ export const ThemeProvider = ({ children }) => {
     }
   }, []);
 
-  const toggleTheme = () => {
-    setTheme((prevTheme) => {
-      const nextTheme = prevTheme === 'light' ? 'dark' : 'light';
+  // `originEl` is the clicked toggle: the new theme spreads out from it. Called as
+  // onClick={toggleTheme} it receives an event instead, and spreads from the centre.
+  const toggleTheme = (originEl) => {
+    const origin = typeof Element !== 'undefined' && originEl instanceof Element ? originEl : null;
+    runSymbioteTransition(origin, () => {
+      // Runs inside the view transition: the DOM must be final when this returns,
+      // so the browser's "after" snapshot shows the new theme.
+      const nextTheme = themeRef.current === 'light' ? 'dark' : 'light';
+      themeRef.current = nextTheme;
+      applyThemeToDocument(nextTheme);
       try {
         localStorage.setItem('theme', nextTheme);
       } catch (e) {
         // Fallback if localStorage is disabled
       }
-      return nextTheme;
+      flushSync(() => setTheme(nextTheme));
     });
   };
 

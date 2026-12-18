@@ -131,7 +131,7 @@ const Navbar = () => {
           <div className="hidden lg:flex items-center gap-3">
             <button
               type="button"
-              onClick={toggleTheme}
+              onClick={(e) => toggleTheme(e.currentTarget)}
               aria-label="Toggle light/dark theme"
               className="h-9 px-3 rounded-xl flex items-center gap-2 text-xs font-mono dark:text-titanium-300 text-sand-charcoal dark:bg-titanium-800 bg-sand-border/60 border dark:border-white/10 border-sand-border hover:border-citron/40 transition-colors select-none"
               title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
@@ -155,7 +155,7 @@ const Navbar = () => {
           <div className="lg:hidden flex items-center gap-2">
             <button
               type="button"
-              onClick={toggleTheme}
+              onClick={(e) => toggleTheme(e.currentTarget)}
               aria-label="Toggle theme"
               className="w-9 h-9 rounded-xl flex items-center justify-center dark:text-titanium-300 text-sand-charcoal dark:bg-titanium-800 bg-sand-border/60 border dark:border-white/10 border-sand-border"
             >

@@ -147,4 +147,22 @@ describe('ThemeContext Auto Detection and Fallback', () => {
     expect(screen.getByTestId('current-theme').textContent).toBe('dark');
     expect(localStorage.getItem('theme')).toBe('dark');
   });
+
+  it('alternates correctly on two quick toggles and updates the page class', () => {
+    render(
+      <ThemeProvider>
+        <TestComponent />
+      </ThemeProvider>
+    );
+
+    act(() => {
+      screen.getByText('Toggle').click();
+      screen.getByText('Toggle').click();
+    });
+
+    expect(screen.getByTestId('current-theme').textContent).toBe('light');
+    expect(localStorage.getItem('theme')).toBe('light');
+    expect(document.documentElement.classList.contains('light')).toBe(true);
+    expect(document.documentElement.classList.contains('dark')).toBe(false);
+  });
 });

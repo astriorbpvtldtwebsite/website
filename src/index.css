@@ -17,6 +17,32 @@ html.light {
   background-color: #F1ECE6;
 }
 
+/* Symbiote theme switch (src/utils/symbioteTransition.js): the new theme's snapshot is
+   revealed over the old one through an animated tendril-shaped clip-path, so the default
+   cross-fade is turned off. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 2;
+}
+
+/* While switching, colours must jump straight to the new theme: otherwise the browser
+   snapshots the page halfway through each element's 300ms colour fade. */
+html.theme-switching,
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
+}
+
 body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   margin: 0;
