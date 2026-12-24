@@ -150,7 +150,7 @@ const HomePage = ({ loading }) => {
                         Contact & Investment
                       </h3>
                       <p className="text-xs dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal mb-4">
-                        Connect regarding seed/angel investment for Tastory, clinical research for DocCo, or general enterprise inquiries.
+                        Connect regarding seed/angel investment for Tastory, clinic partnerships for DocCo, or general enterprise inquiries.
                       </p>
                     </div>
                     <div className="flex items-center gap-1.5 text-xs font-mono text-citron font-semibold">

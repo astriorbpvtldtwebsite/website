@@ -36,7 +36,7 @@ export const absoluteUrl = (path) =>
 // sitemap.xml <lastmod> for pages: the date their content last changed. Bump it
 // (or give a page its own `lastmod`) when you change what a page says; Google
 // stops trusting lastmod if it moves without real changes. Blog posts use their date.
-export const SITE_UPDATED = '2026-12-16';
+export const SITE_UPDATED = '2026-12-24';
 
 export const pageMeta = {
   '/products': {

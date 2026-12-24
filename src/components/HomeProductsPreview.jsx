@@ -57,21 +57,21 @@ const HomeProductsPreview = () => {
         return (
           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-laser-cyan/15 text-laser-cyan border border-laser-cyan/30">
             <CheckCircle2 className="w-3 h-3" />
-            Clinical Protocol Phase
+            Built • Seeking Clinics
           </span>
         );
       case 'mvp-testing':
         return (
           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-purple-500/15 text-purple-400 border border-purple-500/30">
             <Clock className="w-3 h-3" />
-            Architecture & Design v1.4
+            Private Beta
           </span>
         );
       case 'open-source':
         return (
           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-lime-500/15 dark:text-lime-300 text-lime-800 border border-lime-500/30">
             <CheckCircle2 className="w-3 h-3" />
-            Free & Open Source ({version})
+            Coming Soon ({version})
           </span>
         );
       default:

@@ -143,7 +143,7 @@ const TABS = [
       {
         tokens: [
           { text: '    "techStack": ', color: 'text-cyan-300' },
-          { text: '["Flutter", "FastAPI", "Vector Embeddings", "PostgreSQL"]', color: 'text-titanium-200' },
+          { text: '["Flutter", "Firebase", "Cloud Functions", "Algolia"]', color: 'text-titanium-200' },
         ],
       },
       {
@@ -167,7 +167,7 @@ const TABS = [
       {
         tokens: [
           { text: '    "security": ', color: 'text-cyan-300' },
-          { text: '"100% Offline // Encrypted MMKV Storage"', color: 'text-citron' },
+          { text: '"Works Offline // Encrypted MMKV Storage"', color: 'text-citron' },
         ],
       },
       {
@@ -184,7 +184,7 @@ const TABS = [
       {
         tokens: [
           { text: '    "stage": ', color: 'text-cyan-300' },
-          { text: '"v1.0.0 // Free & Open Source"', color: 'text-emerald-400' },
+          { text: '"v1.0.0 // Release Coming Soon"', color: 'text-emerald-400' },
         ],
       },
       {
@@ -195,13 +195,13 @@ const TABS = [
       {
         tokens: [
           { text: '  "docco_and_continuum": {', color: 'text-coral font-bold' },
-          { text: ' // Clinical Scribe & Spatial UI', color: 'text-titanium-500 italic' },
+          { text: ' // Clinic Tools & Founder Workspace', color: 'text-titanium-500 italic' },
         ],
       },
       {
         tokens: [
           { text: '    "stage": ', color: 'text-cyan-300' },
-          { text: '"Clinical Trial Design & Design System v1.4"', color: 'text-emerald-400' },
+          { text: '"DocCo Seeking Clinics // Continuum Private Beta"', color: 'text-emerald-400' },
         ],
       },
       {
@@ -255,17 +255,17 @@ const TABS = [
       },
       {
         tokens: [
-          { text: '  ├── [DONE]  ride-on-watch      v1.0.0 (Android, Open Source)', color: 'text-cyan-300' },
+          { text: '  ├── [DONE]  ride-on-watch      v1.0.0 (Release Coming Soon)', color: 'text-cyan-300' },
         ],
       },
       {
         tokens: [
-          { text: '  ├── [PILOT] docco-scribe       v0.1.0 (Clinical Protocol)', color: 'text-coral' },
+          { text: '  ├── [BUILT] docco              (Seeking Clinics)', color: 'text-coral' },
         ],
       },
       {
         tokens: [
-          { text: '  └── [CORE]  continuum-design   v1.4.0 (Design Tokens)', color: 'text-titanium-300' },
+          { text: '  └── [BETA]  continuum          (Private Beta)', color: 'text-titanium-300' },
         ],
       },
       {
@@ -275,7 +275,7 @@ const TABS = [
       },
       {
         tokens: [
-          { text: '✓ 11 unit tests passed across 2 suites (100% coverage)', color: 'text-emerald-400 font-semibold' },
+          { text: '✓ All unit tests passed', color: 'text-emerald-400 font-semibold' },
         ],
       },
       {

@@ -73,7 +73,7 @@ const Hero = () => {
                 <Layers className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
                 <span className="truncate">
                   <span className="sm:hidden">Explore 5 Apps</span>
-                  <span className="hidden sm:inline">Explore & Test 5 Products</span>
+                  <span className="hidden sm:inline">Explore Our 5 Products</span>
                 </span>
                 <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 group-hover:translate-x-1 transition-transform hidden xs:inline" />
               </Link>
