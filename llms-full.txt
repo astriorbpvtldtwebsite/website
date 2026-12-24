@@ -65,17 +65,17 @@
 
 ### Node 03: Project DocCo — Clinical Workflow & Medical Records Suite
 - **Category**: HealthTech, Clinical Practice Management
-- **Status**: Core software development complete; active clinical research and healthcare practitioner advisory phase.
+- **Status**: Software built; now seeking its first clinic partners.
 - **Target Audience**: Clinics, specialized physicians, independent practitioners, outpatient healthcare facilities.
 - **Core Architecture**:
-  - Security Standards: Aligned with HIPAA, GDPR, and Indian Digital Personal Data Protection (DPDP) guidelines.
+  - Privacy: patient records protected by role-based access. No third-party compliance certification is claimed.
   - Client Stack: React, TypeScript, Web Cryptography API.
   - Backend Stack: Node.js, encrypted PostgreSQL with granular role-based access control (RBAC).
 - **Key Features**: Patient intake digitization, encrypted clinical notes, prescription generation, appointment scheduling, audit trails for patient data access.
 
 ### Node 04: Project Continuum — Offline-First Project Orchestration OS
 - **Category**: Developer Productivity, Agile Project Management
-- **Status**: Private Developer Beta.
+- **Status**: Private beta.
 - **Target Audience**: Software engineers, product leads, distributed asynchronous teams, solo builders.
 - **Core Architecture**:
   - Client Stack: Local-first reactive state management with conflict-free replicated data types (CRDTs).
@@ -85,7 +85,7 @@
 ### Node 05: Ride On Watch (ROW) — Google Maps Directions on Your Smartwatch
 - **Page**: https://astriorb.com/products/ride-on-watch
 - **Category**: Android app for motorcycle riders (mobility, rider tools).
-- **Status**: Version 1.0.0, finished and working on real rides. Free and open source; the GitHub repository and APK are coming soon. No Google Play listing yet. Android 7.0+ only (no iPhone version).
+- **Status**: Version 1.0.0, finished and working on real rides. Free; the open-source GitHub repository and APK are coming soon. No Google Play listing yet. Android 7.0+ only (no iPhone version).
 - **Target Audience**: Motorcycle and scooter riders who navigate with Google Maps and own a smartwatch or fitness band. Built with Indian riders in mind; works anywhere Google Maps does.
 - **What it does**:
   - Directions on the watch: reads Google Maps' navigation notification and posts short, plain-text alerts (-> RIGHT 200M, -> RIGHT NOW, ^ KEEP STRAIGHT, TAKE FLYOVER, ARRIVED) that any watch companion app mirrors, timed to the rider's speed and the watch's delay.

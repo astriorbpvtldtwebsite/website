@@ -14,9 +14,9 @@ For the exhaustive single-file context dossier for LLMs, RAG, and AI agents, see
 ## Product Nodes
 - [FISCLOK](https://astriorb.com/products/fisclok): Free personal finance app for Android (v1.0.2 on Google Play). Tracks spending, money lent and borrowed, budgets and recurring payments. No account, no ads; data stays on the phone with optional backup to the user's own Google Drive. Play Store: https://play.google.com/store/apps/details?id=com.astriorb.fincend
 - [Project Tastory](https://astriorb.com/products): Flagship intelligent culinary discovery and taste-matching platform (Flutter / Firebase).
-- [Project DocCo](https://astriorb.com/products): Clinical workflow and medical records suite (HIPAA/GDPR aligned).
+- [Project DocCo](https://astriorb.com/products): Clinical workflow and medical records suite (built, seeking clinic partners).
 - [Project Continuum](https://astriorb.com/products): Offline-first project orchestration suite with reactive CRDT synchronization.
-- [Ride On Watch (ROW)](https://astriorb.com/products/ride-on-watch): Free, open-source Android app for motorcycle riders. Sends Google Maps' turn-by-turn directions to any smartwatch or fitness band as short alerts, plus a 3D garage with maintenance reminders and a GPS odometer. Version 1.0.0. Works with Google Maps; not affiliated with Google.
+- [Ride On Watch (ROW)](https://astriorb.com/products/ride-on-watch): Free Android app for motorcycle riders; open-source release coming soon. Sends Google Maps' turn-by-turn directions to any smartwatch or fitness band as short alerts, plus a 3D garage with maintenance reminders and a GPS odometer. Version 1.0.0. Works with Google Maps; not affiliated with Google.
 
 ## Leadership
 - **Mohammed Hashim**: Founder & Lead Architect. Computer Science Engineer, former Studio Head at Custodian Games Pvt. Ltd., Creative Consultant at Hopz Corp Pvt. Ltd., and AI engineer with industry tenure at Annolive (Bangalore).
