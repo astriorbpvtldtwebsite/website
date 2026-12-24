@@ -81,7 +81,7 @@ await make('og-fisclok.png', {
 await make('og-ride-on-watch.png', {
   bg: { base: '#131313', glow: '#C3F400' },
   copy: {
-    eyebrow: 'Ride On Watch · Free & open source',
+    eyebrow: 'Ride On Watch · Free Android app',
     eyebrowColor: '#C3F400',
     lines: ['Google Maps turns', 'on your smartwatch.'],
     sub: 'An Android app for motorcycle riders.',

@@ -71,8 +71,8 @@ const DualProductCards = ({ doccoProduct, continuumProduct, onOpenBlueprintModal
               </span>
 
               <span className="px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-mono font-bold dark:bg-cyan-500/15 bg-cyan-500/20 text-cyan-400 border border-cyan-500/30">
-                <span className="sm:hidden">DEV DONE • CLIENT PILOT</span>
-                <span className="hidden sm:inline">DEV COMPLETED • CLIENT ENGAGEMENT</span>
+                <span className="sm:hidden">SEEKING CLINICS</span>
+                <span className="hidden sm:inline">BUILT • SEEKING CLINIC PARTNERS</span>
               </span>
             </div>
 
@@ -103,11 +103,11 @@ const DualProductCards = ({ doccoProduct, continuumProduct, onOpenBlueprintModal
             <div className="p-3.5 sm:p-5 rounded-2xl dark:bg-titanium-900 bg-sand-border/30 border dark:border-white/10 border-sand-border space-y-3 sm:space-y-3.5">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 pb-2 border-b dark:border-white/10 border-sand-border">
                 <span className="text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/60 uppercase tracking-wider">
-                  <span className="sm:hidden">DATA GOVERNANCE & PROTOCOLS</span>
-                  <span className="hidden sm:inline">CLINICAL DATA GOVERNANCE & PROTOCOL SPECS</span>
+                  <span className="sm:hidden">HOW IT WORKS</span>
+                  <span className="hidden sm:inline">HOW DOCCO WORKS</span>
                 </span>
                 <span className="self-start sm:self-auto text-[9px] sm:text-[10px] font-mono text-cyan-400 font-bold px-2 py-0.5 rounded dark:bg-cyan-500/15 bg-cyan-500/20 border border-cyan-500/25 whitespace-nowrap">
-                  HIPAA ARCHITECTURE
+                  PRIVACY FIRST
                 </span>
               </div>
 
@@ -117,12 +117,12 @@ const DualProductCards = ({ doccoProduct, continuumProduct, onOpenBlueprintModal
                   <div className="flex items-center justify-between">
                     <span className="font-bold dark:text-white text-sand-charcoal flex items-center gap-1.5">
                       <Lock size={12} className="text-cyan-400" />
-                      01. Zero-Knowledge Patient Intake
+                      01. Patient Intake
                     </span>
-                    <span className="text-[10px] text-cyan-400 font-bold">Field-Level AES-256</span>
+                    <span className="text-[10px] text-cyan-400 font-bold">Encrypted Records</span>
                   </div>
                   <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 pl-4 font-sans">
-                    Structured symptom capture and health records are encrypted client-side prior to transit, preventing unauthenticated inspection.
+                    Symptoms and history are captured in a structured form, so nothing is lost between visits.
                   </p>
                 </div>
 
@@ -130,12 +130,12 @@ const DualProductCards = ({ doccoProduct, continuumProduct, onOpenBlueprintModal
                   <div className="flex items-center justify-between">
                     <span className="font-bold dark:text-white text-sand-charcoal flex items-center gap-1.5">
                       <Activity size={12} className="text-cyan-400" />
-                      02. Physician Diagnostic Workspace
+                      02. Doctor Workspace
                     </span>
-                    <span className="text-[10px] text-emerald-400 font-bold">Role-Based RBAC</span>
+                    <span className="text-[10px] text-emerald-400 font-bold">Role-Based Access</span>
                   </div>
                   <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 pl-4 font-sans">
-                    Unified consultation dashboard supporting ICD-11 coding, differential clinical insights, and instant longitudinal history review.
+                    One place for consultations, notes and the patient's full history.
                   </p>
                 </div>
 
@@ -143,19 +143,19 @@ const DualProductCards = ({ doccoProduct, continuumProduct, onOpenBlueprintModal
                   <div className="flex items-center justify-between">
                     <span className="font-bold dark:text-white text-sand-charcoal flex items-center gap-1.5">
                       <FileCheck2 size={12} className="text-cyan-400" />
-                      03. Cryptographically Signed e-Rx
+                      03. Digital Prescriptions
                     </span>
-                    <span className="text-[10px] text-citron font-bold">Tamper-Evident Hash</span>
+                    <span className="text-[10px] text-citron font-bold">Linked to Record</span>
                   </div>
                   <p className="text-[11px] dark:text-titanium-300 text-sand-charcoal/70 pl-4 font-sans">
-                    Digital prescriptions are sealed with an irreversible cryptographic checksum committed to the patient's authenticated record.
+                    Prescriptions are written digitally and kept with the patient's record.
                   </p>
                 </div>
               </div>
 
               {/* Status footer inside card */}
               <div className="flex items-center justify-between text-[11px] font-mono dark:text-titanium-400 text-sand-charcoal/60 pt-1">
-                <span>Standard: HIPAA / GDPR Ready</span>
+                <span>Patient consent controls</span>
                 <span className="text-cyan-400 font-bold">Zero Ad Trackers</span>
               </div>
             </div>
@@ -188,7 +188,7 @@ const DualProductCards = ({ doccoProduct, continuumProduct, onOpenBlueprintModal
               to="/contact"
               className="text-xs font-mono font-semibold text-cyan-400 hover:underline flex items-center justify-center sm:justify-start gap-1"
             >
-              <span>PARTNER PILOT INQUIRY</span>
+              <span>PARTNER WITH US</span>
               <ArrowRight size={13} className="shrink-0" />
             </Link>
           </div>
@@ -207,7 +207,7 @@ const DualProductCards = ({ doccoProduct, continuumProduct, onOpenBlueprintModal
               </span>
 
               <span className="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold dark:bg-purple-500/15 bg-purple-500/20 text-purple-400 border border-purple-500/30">
-                MVP PRIVATE BETA
+                PRIVATE BETA
               </span>
             </div>
 

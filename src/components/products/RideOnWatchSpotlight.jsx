@@ -22,7 +22,7 @@ const RideOnWatchSpotlight = ({ product, onOpenBlueprintModal }) => {
           </div>
           <div className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-mono font-bold bg-lime-500/15 border border-lime-500/30 dark:text-lime-300 text-lime-800">
             <CheckCircle2 size={13} className="shrink-0" />
-            <span>v1.0.0 // FREE & OPEN SOURCE</span>
+            <span>v1.0.0 // RELEASE COMING SOON</span>
           </div>
         </div>
 

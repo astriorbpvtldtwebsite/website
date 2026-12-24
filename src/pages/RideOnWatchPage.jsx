@@ -285,7 +285,7 @@ const RideOnWatchPage = () => {
               />
               <div className="flex flex-wrap gap-2 mb-5 text-[11px] font-mono">
                 <span className="px-2.5 py-1 rounded-full bg-lime-500/15 border border-lime-500/30 dark:text-lime-300 text-lime-800 font-semibold">
-                  v1.0.0 · Free & open source
+                  v1.0.0 · Release coming soon
                 </span>
                 <span className="px-2.5 py-1 rounded-full dark:bg-titanium-800 bg-white border dark:border-white/10 border-sand-border dark:text-titanium-200 text-sand-charcoal/80">
                   Android 7.0+
@@ -523,7 +523,7 @@ const RideOnWatchPage = () => {
               <img src={`${IMG}/row_icon_192.png`} alt="" width={64} height={64} className="w-16 h-16 mx-auto mb-4 rounded-2xl" />
               <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">Get Ride On Watch</h2>
               <p className="text-sm dark:text-titanium-300 text-sand-charcoal/80 mb-6">
-                Free and open source. Android 7.0 or newer, with Google Maps installed.
+                Free, with an open-source release coming soon. Android 7.0 or newer, with Google Maps installed.
               </p>
               <div className="flex justify-center mb-8">
                 <DownloadButtons />

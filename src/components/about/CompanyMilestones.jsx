@@ -24,18 +24,18 @@ const milestones = [
   },
   {
     year: '2025',
-    tag: 'COMPANY INCORPORATION & FIRST LAUNCH',
-    title: 'AstriOrb Pvt. Ltd. Founded & Commercial Release',
-    desc: 'Official incorporation in Kerala, India by Mohammed Hashim. Successfully launched FISCLOK v1.0.2 on Google Play Store. Completed Tastory Flutter MVP development.',
-    badge: 'Completed & Live',
+    tag: 'COMPANY INCORPORATION & FIRST MVP',
+    title: 'AstriOrb Pvt. Ltd. Founded & Tastory Built',
+    desc: 'Official incorporation in Kerala, India by Mohammed Hashim. Completed development of the Tastory MVP in December.',
+    badge: 'Completed',
     badgeColor: 'text-emerald-400 border-emerald-500/30 bg-emerald-500/10',
     icon: Rocket,
   },
   {
     year: '2026',
     tag: 'RIDER TOOLS & CLINICAL LABS',
-    title: 'Ride On Watch & Flagship Seed Round',
-    desc: 'Built Ride On Watch, an Android app that puts Google Maps directions on any smartwatch, and finished its 1.0 release. Clinical trials for DocCo. Actively presenting Tastory to venture funds.',
+    title: 'FISCLOK Live, Ride On Watch Finished',
+    desc: 'Launched FISCLOK on Google Play. Built Ride On Watch, an Android app that puts Google Maps directions on any smartwatch, and finished its 1.0 release. Finished building DocCo and began talking to clinics. Actively presenting Tastory to venture funds.',
     badge: 'Active Phase',
     badgeColor: 'text-citron border-citron/30 bg-citron/10',
     icon: Cpu,
@@ -63,7 +63,7 @@ const CompanyMilestones = () => {
           The AstriOrb Evolution
         </h2>
         <p className="text-sm sm:text-lg dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
-          From late-night architectural whiteboarding in Kerala to live Google Play releases and an open-source rider app.
+          From late-night architectural whiteboarding in Kerala to live Google Play releases and a finished rider app.
         </p>
       </div>
 

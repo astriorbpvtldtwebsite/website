@@ -30,7 +30,7 @@ const stats = [
   {
     label: 'Rider App (Android)',
     value: 'Ride On Watch v1.0',
-    sub: 'Free & Open Source',
+    sub: 'Release Coming Soon',
     icon: Watch,
     color: 'dark:text-lime-300 text-lime-700',
     borderColor: 'border-lime-500/30',
@@ -38,7 +38,7 @@ const stats = [
   {
     label: 'Enterprise Clinical',
     value: 'DocCo Health',
-    sub: 'Client Research Phase',
+    sub: 'Seeking Clinic Partners',
     icon: Activity,
     color: 'text-cyan-400',
     borderColor: 'border-cyan-500/30',
@@ -46,7 +46,7 @@ const stats = [
   {
     label: 'Hybrid Founder OS',
     value: 'Continuum OS',
-    sub: 'Tasks, Notes & Events',
+    sub: 'Private Beta',
     icon: Kanban,
     color: 'text-purple-400',
     borderColor: 'border-purple-500/30',

@@ -27,15 +27,15 @@ export const jobRoles = [
     type: 'Flexible / Contract',
     experience: 'Domain Researcher / BioTech',
     color: 'text-cyan-400',
-    badge: 'Clinical Pilot',
+    badge: 'HealthTech',
     description:
       'Collaborate on Project DocCo to synthesize clinical workflows, conduct healthcare practitioner interviews, and ensure patient health record integrity and compliance.',
     highlights: [
       'Physician-patient consultation protocol analysis',
-      'Zero-knowledge health record consent ledger design',
-      'Clinical trial feedback coordination with partner doctors',
+      'Patient consent and record-access design',
+      'Gathering feedback from doctors and clinics',
     ],
-    techStack: ['Clinical Protocols', 'HIPAA / GDPR', 'Medical UX', 'Research'],
+    techStack: ['Clinical Workflows', 'Health Data Privacy', 'Medical UX', 'Research'],
   },
   {
     id: 'growth-community',

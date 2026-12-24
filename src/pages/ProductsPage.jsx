@@ -73,7 +73,7 @@ const ProductsPage = () => {
     '@type': 'CollectionPage',
     name: 'AstriOrb Products & Systems Architecture',
     description:
-      "Discover AstriOrb's 5 products: FISCLOK, Tastory, Ride On Watch, DocCo, and Continuum. Explore zero-knowledge finance vaults, Google Maps directions on your smartwatch, clinical workflows, and first-principles architecture.",
+      "Discover AstriOrb's 5 products: FISCLOK, Tastory, Ride On Watch, DocCo, and Continuum. Explore private personal finance, Google Maps directions on your smartwatch, clinical workflows, and first-principles architecture.",
     url: 'https://astriorb.com/products',
     mainEntity: {
       '@type': 'ItemList',
@@ -82,7 +82,7 @@ const ProductsPage = () => {
           '@type': 'ListItem',
           position: 1,
           name: 'FISCLOK',
-          description: 'Zero-knowledge personal finance manager on Android.',
+          description: 'Private personal finance manager for Android. Data stays on your phone.',
           url: 'https://play.google.com/store/apps/details?id=com.astriorb.fincend',
         },
         {
@@ -110,7 +110,7 @@ const ProductsPage = () => {
           '@type': 'ListItem',
           position: 5,
           name: 'Ride On Watch (ROW)',
-          description: "Free, open-source Android app that sends Google Maps' turn-by-turn directions to any smartwatch, plus a 3D garage for your motorcycle.",
+          description: "Free Android app (open-source release coming soon) that sends Google Maps' turn-by-turn directions to any smartwatch, plus a 3D garage for your motorcycle.",
           url: 'https://astriorb.com/products/ride-on-watch',
         },
       ],
@@ -218,7 +218,7 @@ const ProductsPage = () => {
                   Partner with AstriOrb on High-Impact Products
                 </h3>
                 <p className="text-xs sm:text-sm dark:text-titanium-300 text-sand-charcoal/80 leading-relaxed font-normal">
-                  Whether you are an angel syndicate reviewing Tastory’s consumer rollout, an enterprise team assessing DocCo’s compliance ledger, or a rider community interested in Ride On Watch — we welcome technical audits and partnership inquiries.
+                  Whether you are an angel syndicate reviewing Tastory’s consumer rollout, an enterprise team assessing DocCo, or a rider community interested in Ride On Watch — we welcome technical audits and partnership inquiries.
                 </p>
               </div>
 

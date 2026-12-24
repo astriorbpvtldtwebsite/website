@@ -87,7 +87,7 @@ const bodies = {
     return [
       productSection(row),
       h2('Availability'),
-      p('Android 7.0 and up. Free and open source; the GitHub repository and APK are coming soon.'),
+      p('Android 7.0 and up. Free. The open-source GitHub repository and APK are coming soon.'),
       p("Ride safely. Don't operate your phone or watch while riding, and obey local laws. The road and its signs always come first."),
       p('Google Maps is a trademark of Google LLC. Ride On Watch is an independent project, not affiliated with Google.'),
     ].join('');

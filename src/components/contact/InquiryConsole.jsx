@@ -2,8 +2,9 @@ import React, { useState, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { Send, CheckCircle2, ShieldCheck, RefreshCw, AlertCircle, MessageSquare } from 'lucide-react';
 import SpotlightCard from '../SpotlightCard';
-import { sanitizeFormData } from '../../utils/sanitize';
-import { SUCCESS_MESSAGE_DURATION, EMAIL_CONFIG } from '../../utils/constants';
+import { sanitizeEmail, escapeTags } from '../../utils/sanitize';
+import { openMailDraft } from '../../utils/mailDraft';
+import { EMAIL_CONFIG } from '../../utils/constants';
 import emailjs from '@emailjs/browser';
 
 // Initialize EmailJS with public key if available
@@ -24,10 +25,10 @@ const inquiryTypes = [
   },
   {
     value: 'client_docco',
-    label: 'Clinical / Healthcare Pilots (Project DocCo)',
+    label: 'Clinics & Healthcare (DocCo)',
     shortLabel: 'Clinical (DocCo)',
-    title: 'Clinical & Healthcare Pilots',
-    subtitle: 'Project DocCo • Hospital & Clinical Trials',
+    title: 'Clinics & Healthcare',
+    subtitle: 'DocCo • Clinic & Hospital Partnerships',
     badge: 'DocCo Clinical',
   },
   {
@@ -64,16 +65,18 @@ const inquiryTypes = [
   },
 ];
 
+const EMPTY_FORM = {
+  from_name: '',
+  from_email: '',
+  company: '',
+  inquiry_type: 'investor_tastory',
+  message: '',
+};
+
 const InquiryConsole = () => {
-  const [formData, setFormData] = useState({
-    from_name: '',
-    from_email: '',
-    company: '',
-    inquiry_type: 'investor_tastory',
-    message: '',
-  });
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [formData, setFormData] = useState(EMPTY_FORM);
+  const [status, setStatus] = useState('idle'); // idle | sending | sent | draft
+  const isSubmitting = status === 'sending';
   const [error, setError] = useState('');
   const formRef = useRef();
 
@@ -93,79 +96,58 @@ const InquiryConsole = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setIsSubmitting(true);
     setError('');
 
-    const sanitizedData = sanitizeFormData(formData);
-
-    if (!sanitizedData.from_email) {
-      setError('Please provide a valid email address.');
-      setIsSubmitting(false);
+    const email = sanitizeEmail(formData.from_email);
+    if (!email) {
+      setError('Please enter a valid email address.');
       return;
     }
 
-    const templateParams = {
-      to_name: `${EMAIL_CONFIG.companyName} Team`,
-      to_email: EMAIL_CONFIG.companyEmail,
-      from_name: sanitizedData.from_name,
-      from_email: sanitizedData.from_email,
-      company: sanitizedData.company || 'Not specified',
-      inquiry_type: sanitizedData.inquiry_type,
-      message: sanitizedData.message,
-      reply_to: sanitizedData.from_email,
-      website_url: 'https://astriorb.com',
-      company_logo: 'https://astriorb.com/logo.png',
-      linkedin_url: 'https://linkedin.com/company/astriorb',
+    setStatus('sending');
+    const name = formData.from_name.trim();
+    const company = formData.company.trim() || 'Not specified';
+    const message = formData.message.trim();
+    const { inquiry_type: inquiryType } = formData;
+
+    // The visitor still has to press send in their own email app, so this is never
+    // reported as sent, and the form keeps what they typed.
+    const fallBackToDraft = () => {
+      const toFounder = inquiryType === 'investor_tastory' || inquiryType === 'general_partnership';
+      openMailDraft({
+        to: toFounder ? EMAIL_CONFIG.founderEmail : EMAIL_CONFIG.supportEmail,
+        subject: `[AstriOrb Inquiry] ${inquiryType} - ${name}`,
+        body: `From: ${name} (${email})\nCompany: ${company}\nInquiry: ${inquiryType}\n\n${message}`,
+      });
+      setStatus('draft');
     };
 
-    const targetEmail = (sanitizedData.inquiry_type === 'investor_tastory' || sanitizedData.inquiry_type === 'general_partnership')
-      ? 'hashim@astriorb.com'
-      : 'support@astriorb.com';
+    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+    if (!serviceId || !templateId) {
+      fallBackToDraft();
+      return;
+    }
 
     try {
-      if (import.meta.env.VITE_EMAILJS_SERVICE_ID && import.meta.env.VITE_EMAILJS_TEMPLATE_ID) {
-        await emailjs.send(
-          import.meta.env.VITE_EMAILJS_SERVICE_ID,
-          import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-          templateParams
-        );
-      } else {
-        // Fallback simulation/mailto trigger
-        const subject = encodeURIComponent(`[AstriOrb Inquiry] ${sanitizedData.inquiry_type} - ${sanitizedData.from_name}`);
-        const body = encodeURIComponent(
-          `From: ${sanitizedData.from_name} (${sanitizedData.from_email})\n` +
-          `Entity: ${sanitizedData.company}\n` +
-          `Inquiry: ${sanitizedData.inquiry_type}\n\n` +
-          `Message:\n${sanitizedData.message}`
-        );
-        window.location.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
-      }
-
-      setIsSubmitted(true);
-      setFormData({
-        from_name: '',
-        from_email: '',
-        company: '',
-        inquiry_type: 'investor_tastory',
-        message: '',
+      await emailjs.send(serviceId, templateId, {
+        to_name: `${EMAIL_CONFIG.companyName} Team`,
+        to_email: EMAIL_CONFIG.companyEmail,
+        from_name: escapeTags(name),
+        from_email: email,
+        company: escapeTags(company),
+        inquiry_type: inquiryType,
+        message: escapeTags(message),
+        reply_to: email,
+        website_url: 'https://astriorb.com',
+        company_logo: 'https://astriorb.com/logo.png',
+        linkedin_url: 'https://linkedin.com/company/astriorb',
       });
-
-      setTimeout(() => {
-        setIsSubmitted(false);
-      }, SUCCESS_MESSAGE_DURATION);
+      setStatus('sent');
+      setFormData(EMPTY_FORM);
     } catch (err) {
       console.error('Failed to send message:', err);
-      // Fallback mailto
-      const subject = encodeURIComponent(`[AstriOrb Inquiry] ${sanitizedData.inquiry_type} - ${sanitizedData.from_name}`);
-      const body = encodeURIComponent(
-        `From: ${sanitizedData.from_name} (${sanitizedData.from_email})\n` +
-        `Entity: ${sanitizedData.company}\n\n` +
-        `Message:\n${sanitizedData.message}`
-      );
-      window.location.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
-      setIsSubmitted(true);
-    } finally {
-      setIsSubmitting(false);
+      fallBackToDraft();
     }
   };
 
@@ -178,23 +160,23 @@ const InquiryConsole = () => {
             <div>
               <div className="flex items-center gap-2 text-[10px] sm:text-xs font-mono text-citron uppercase tracking-wider font-bold mb-1">
                 <MessageSquare size={14} />
-                <span>INQUIRY TRANSMISSION CONSOLE</span>
+                <span>CONTACT FORM</span>
               </div>
               <h3 className="text-xl sm:text-3xl font-extrabold font-mono dark:text-white text-sand-charcoal">
-                Send an Encrypted Dispatch
+                Send us a message
               </h3>
             </div>
 
             <div className="inline-flex items-center gap-1.5 text-[10px] sm:text-xs font-mono text-emerald-400 dark:bg-emerald-500/10 bg-emerald-500/20 px-2.5 sm:px-3 py-1 rounded-full border border-emerald-500/30 self-start sm:self-auto">
               <ShieldCheck size={13} />
-              <span>Zero-Surveillance Privacy</span>
+              <span>Your details stay private</span>
             </div>
           </div>
 
           {/* Quick Select Channel Pills (swipeable horizontal row on mobile) */}
           <div className="mb-6 sm:mb-8">
             <label className="text-[10px] sm:text-[11px] font-mono uppercase tracking-wider dark:text-titanium-400 text-sand-charcoal/70 block mb-2 sm:mb-2.5">
-              1. Select Area of Interest / Subject Node
+              1. What is this about?
             </label>
             <div className="flex overflow-x-auto no-scrollbar sm:flex-wrap items-center gap-1.5 sm:gap-2 pb-1 -mx-4 sm:mx-0 px-4 sm:px-0">
               {inquiryTypes.map((type) => {
@@ -220,7 +202,7 @@ const InquiryConsole = () => {
           {/* Form */}
           <form ref={formRef} onSubmit={handleSubmit} className="space-y-3 sm:space-y-4">
             <label className="text-[10px] sm:text-[11px] font-mono uppercase tracking-wider dark:text-titanium-400 text-sand-charcoal/70 block">
-              2. Transmission Coordinates
+              2. Your details
             </label>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
@@ -231,7 +213,9 @@ const InquiryConsole = () => {
                   value={formData.from_name}
                   onChange={handleChange}
                   required
-                  placeholder="Your Name *"
+                  placeholder="Your name *"
+                  aria-label="Your name"
+                  autoComplete="name"
                   className="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-mono dark:bg-titanium-900 bg-sand-border/30 border dark:border-white/10 border-sand-border dark:text-white text-sand-charcoal placeholder:text-sand-charcoal/40 dark:placeholder:text-titanium-500 focus:outline-none focus:border-citron shadow-sm"
                 />
               </div>
@@ -243,7 +227,9 @@ const InquiryConsole = () => {
                   value={formData.from_email}
                   onChange={handleChange}
                   required
-                  placeholder="Email Address *"
+                  placeholder="Email address *"
+                  aria-label="Email address"
+                  autoComplete="email"
                   className="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-mono dark:bg-titanium-900 bg-sand-border/30 border dark:border-white/10 border-sand-border dark:text-white text-sand-charcoal placeholder:text-sand-charcoal/40 dark:placeholder:text-titanium-500 focus:outline-none focus:border-citron shadow-sm"
                 />
               </div>
@@ -256,7 +242,9 @@ const InquiryConsole = () => {
                   name="company"
                   value={formData.company}
                   onChange={handleChange}
-                  placeholder="Organization / Entity / Fund (Optional)"
+                  placeholder="Company (optional)"
+                  aria-label="Company"
+                  autoComplete="organization"
                   className="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-mono dark:bg-titanium-900 bg-sand-border/30 border dark:border-white/10 border-sand-border dark:text-white text-sand-charcoal placeholder:text-sand-charcoal/40 dark:placeholder:text-titanium-500 focus:outline-none focus:border-citron shadow-sm"
                 />
               </div>
@@ -268,7 +256,7 @@ const InquiryConsole = () => {
                   value={formData.inquiry_type}
                   onChange={(val) => setFormData((p) => ({ ...p, inquiry_type: val }))}
                   options={inquiryTypes}
-                  modalTitle="Select Subject Node"
+                  modalTitle="What is this about?"
                   modalIcon={MessageSquare}
                   placeholder="Select Area of Inquiry"
                 />
@@ -282,28 +270,39 @@ const InquiryConsole = () => {
                 onChange={handleChange}
                 required
                 rows={4}
-                placeholder="Describe your inquiry, investment thesis, partnership proposal, or product feedback..."
+                placeholder="How can we help?"
+                aria-label="Message"
                 className="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-mono dark:bg-titanium-900 bg-sand-border/30 border dark:border-white/10 border-sand-border dark:text-white text-sand-charcoal placeholder:text-sand-charcoal/40 dark:placeholder:text-titanium-500 focus:outline-none focus:border-citron shadow-sm custom-scrollbar"
               />
             </div>
 
             {error && (
-              <div className="p-3 rounded-xl bg-rose-500/15 border border-rose-500/30 text-rose-400 text-xs font-mono flex items-center gap-2">
+              <div role="alert" className="p-3 rounded-xl bg-rose-500/15 border border-rose-500/30 text-rose-400 text-xs font-mono flex items-center gap-2">
                 <AlertCircle size={15} />
                 <span>{error}</span>
               </div>
             )}
 
-            {isSubmitted && (
-              <div className="p-3.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-mono flex items-center justify-center gap-2">
+            {status === 'draft' && (
+              <div role="alert" className="p-3.5 rounded-xl bg-amber-500/15 border border-amber-500/30 dark:text-amber-300 text-amber-800 text-xs sm:text-sm flex items-start gap-2">
+                <AlertCircle size={16} className="shrink-0 mt-0.5" />
+                <span>
+                  Your message has not been sent yet. We opened a draft in your email app: press send there, or write to{' '}
+                  <a href={`mailto:${EMAIL_CONFIG.supportEmail}`} className="underline">{EMAIL_CONFIG.supportEmail}</a>.
+                </span>
+              </div>
+            )}
+
+            {status === 'sent' && (
+              <div role="status" className="p-3.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-mono flex items-center justify-center gap-2">
                 <CheckCircle2 size={16} />
-                <span>Transmission successful! Our technical leadership team will respond within 24 hours.</span>
+                <span>Message sent. We usually reply within 24 hours.</span>
               </div>
             )}
 
             <div className="pt-2.5 sm:pt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
               <span className="text-[10px] sm:text-[11px] font-mono dark:text-titanium-400 text-sand-charcoal/60 text-center sm:text-left">
-                Encrypted in transit • Zero non-consensual telemetry
+                We only use your details to reply to you.
               </span>
 
               <button
@@ -314,12 +313,12 @@ const InquiryConsole = () => {
                 {isSubmitting ? (
                   <>
                     <RefreshCw size={14} className="animate-spin" />
-                    <span>TRANSMITTING DISPATCH...</span>
+                    <span>Sending...</span>
                   </>
                 ) : (
                   <>
                     <Send size={14} />
-                    <span>TRANSMIT DISPATCH</span>
+                    <span>Send message</span>
                   </>
                 )}
               </button>

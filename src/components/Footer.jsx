@@ -31,7 +31,7 @@ const Footer = () => {
     },
     {
       name: 'Project Tastory',
-      category: 'Taste Vector AI',
+      category: 'Food & Recipes',
       href: '/products?id=tastory',
       isExternal: false,
       badge: 'FLAGSHIP',
@@ -43,7 +43,7 @@ const Footer = () => {
       category: 'Rider App (Android)',
       href: '/products/ride-on-watch',
       isExternal: false,
-      badge: 'OPEN SOURCE',
+      badge: 'COMING SOON',
       badgeColor: 'text-lime-700 dark:text-lime-300 bg-lime-500/10 border-lime-500/25',
       dotColor: 'bg-lime-400',
     },
@@ -52,7 +52,7 @@ const Footer = () => {
       category: 'Clinical HealthTech',
       href: '/products?id=docco',
       isExternal: false,
-      badge: 'CLINICAL R&D',
+      badge: 'SEEKING CLINICS',
       badgeColor: 'text-purple-500 dark:text-purple-400 bg-purple-500/10 border-purple-500/25',
       dotColor: 'bg-purple-400',
     },
@@ -61,7 +61,7 @@ const Footer = () => {
       category: 'SaaS Platform',
       href: '/products?id=continuum',
       isExternal: false,
-      badge: 'BETA',
+      badge: 'PRIVATE BETA',
       badgeColor: 'text-amber-500 dark:text-amber-400 bg-amber-500/10 border-amber-500/25',
       dotColor: 'bg-amber-400',
     },
@@ -80,7 +80,7 @@ const Footer = () => {
     { name: 'Website Terms of Service', href: '/terms' },
     { name: 'FISCLOK Privacy Policy', href: '/fisclok/privacy-policy/' },
     { name: 'FISCLOK Terms of Service', href: '/fisclok/terms/' },
-    { name: 'GDPR & ISO Compliance', href: '/gdpr' },
+    { name: 'GDPR & Your Data Rights', href: '/gdpr' },
     { name: 'Software License Agreement', href: '/license' },
   ];
 
@@ -132,10 +132,10 @@ const Footer = () => {
           <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-[10px] sm:text-[11px] font-mono">
             <span className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full dark:bg-titanium-800/90 bg-white/90 border dark:border-white/10 border-sand-border text-citron font-semibold shadow-sm whitespace-nowrap">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span>LAB TELEMETRY // ACTIVE RUNTIME</span>
+              <span>INDEPENDENT SOFTWARE COMPANY</span>
             </span>
             <span className="dark:text-titanium-400 text-sand-charcoal/75 hidden sm:inline">
-              KERALA R&D HEADQUARTERS • GLOBAL DEPLOYMENTS
+              BUILT IN KERALA, INDIA
             </span>
           </div>
 
@@ -338,7 +338,7 @@ const Footer = () => {
 
             <div className="mt-4 pt-3 border-t dark:border-white/5 border-sand-border/60 text-[10px] font-mono dark:text-titanium-400 text-sand-charcoal/75 flex items-center gap-1.5">
               <ShieldCheck className="w-3 h-3 text-emerald-400 shrink-0" />
-              <span>Full compliance with GDPR & India DPDP Act.</span>
+              <span>Read how we handle your data.</span>
             </div>
           </div>
         </div>
@@ -353,7 +353,7 @@ const Footer = () => {
 
           <div className="flex items-center gap-4">
             <span className="hidden lg:inline text-[11px] text-citron font-semibold">
-              OFFLINE-FIRST // ZERO CORPORATE TELEMETRY
+              PRIVACY-FIRST SOFTWARE
             </span>
 
             <button

@@ -1,20 +1,11 @@
 /**
- * Sanitize user input to prevent XSS attacks
- * @param {string} input - The input string to sanitize
- * @returns {string} - Sanitized string
+ * Neutralise HTML tags in text that goes into an email template. Everything else,
+ * including apostrophes, ampersands and slashes, is left as typed so messages stay readable.
+ * @param {string} input
+ * @returns {string}
  */
-export const sanitizeInput = (input) => {
-  if (typeof input !== 'string') return '';
-  
-  return input
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#x27;')
-    .replace(/\//g, '&#x2F;')
-    .trim();
-};
+export const escapeTags = (input) =>
+  typeof input === 'string' ? input.replace(/</g, '&lt;').replace(/>/g, '&gt;') : '';
 
 /**
  * Sanitize email to ensure it's valid format
@@ -28,23 +19,4 @@ export const sanitizeEmail = (email) => {
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   
   return emailRegex.test(sanitized) ? sanitized : '';
-};
-
-/**
- * Sanitize form data object
- * @param {Object} formData - Form data object
- * @returns {Object} - Sanitized form data
- */
-export const sanitizeFormData = (formData) => {
-  const sanitized = {};
-  
-  for (const [key, value] of Object.entries(formData)) {
-    if (key === 'from_email' || key.includes('email')) {
-      sanitized[key] = sanitizeEmail(value);
-    } else {
-      sanitized[key] = sanitizeInput(value);
-    }
-  }
-  
-  return sanitized;
 };

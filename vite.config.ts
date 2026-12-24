@@ -33,12 +33,6 @@ export default defineConfig({
             if (id.includes('react-icons')) {
               return 'vendor-icons';
             }
-            if (id.includes('three')) {
-              return 'vendor-three';
-            }
-            if (id.includes('@paper-design')) {
-              return 'vendor-shaders';
-            }
             return 'vendor-misc';
           }
         },

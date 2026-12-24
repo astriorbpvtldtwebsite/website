@@ -141,7 +141,7 @@ const FlagshipSpotlight = ({ product, onOpenTastoryModal, onOpenBlueprintModal }
                   </span>
                 </div>
                 <span className="self-start sm:self-auto text-[9px] sm:text-[10px] font-mono px-2 py-0.5 rounded bg-citron/15 text-citron border border-citron/25 font-bold whitespace-nowrap">
-                  PRODUCTION READY
+                  MVP COMPLETE
                 </span>
               </div>
 

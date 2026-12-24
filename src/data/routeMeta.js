@@ -56,7 +56,7 @@ export const pageMeta = {
   '/products/ride-on-watch': {
     title: 'Ride On Watch — Google Maps Directions on Your Watch',
     description:
-      "Free, open-source Android app for riders. It sends Google Maps' turn-by-turn directions to your smartwatch or fitness band, plus a bike garage and service reminders.",
+      "Free Android app for riders, open-source release coming soon. It sends Google Maps' turn-by-turn directions to your smartwatch or fitness band, plus a bike garage and service reminders.",
     image: ROW_IMAGE,
     url: '/products/ride-on-watch',
     type: 'website',

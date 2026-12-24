@@ -9,7 +9,7 @@ const pillars = [
     tag: 'PRIVACY BY DESIGN',
     color: 'text-emerald-400',
     description:
-      'We reject data harvesting. From FISCLOK’s local-first MMKV vault to DocCo’s zero-knowledge health records, our applications keep user data on device or strictly end-to-end encrypted.',
+      'We reject data harvesting. FISCLOK and Ride On Watch keep your data on your own phone, with no account needed and no tracking.',
   },
   {
     icon: Zap,
@@ -80,7 +80,7 @@ const ProductPhilosophy = () => {
 
             <div className="pt-4 mt-6 border-t dark:border-white/5 border-sand-border flex items-center gap-1.5 text-[11px] font-mono text-citron">
               <CheckCircle2 size={12} />
-              <span>Core Principle Verified</span>
+              <span>Core Principle</span>
             </div>
           </SpotlightCard>
         ))}

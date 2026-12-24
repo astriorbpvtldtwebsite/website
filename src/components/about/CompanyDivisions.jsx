@@ -66,10 +66,10 @@ const divisions = [
     color: 'text-cyan-400',
     borderGlow: 'hover:border-cyan-500/50',
     description:
-      'Architects compliance-grade healthcare consultation platforms with zero-knowledge record ledgers, alongside high-velocity CRDT-synced sprint operating systems.',
+      'Builds DocCo, a workflow platform for clinics, and Continuum, an offline-first workspace for freelancers and founders.',
     tech: ['React', 'Node.js', 'PostgreSQL / Supabase', 'CRDT Offline'],
-    status: 'Client Research Phase & Beta Testing',
-    statusMobile: 'Client Beta Phase',
+    status: 'DocCo: Seeking Clinics • Continuum: Private Beta',
+    statusMobile: 'Partners & Beta',
   },
 ];
 

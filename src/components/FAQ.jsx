@@ -12,7 +12,7 @@ const faqs = [
   {
     question: 'What are the 5 core projects currently in AstriOrb’s ecosystem?',
     answer:
-      'Our portfolio includes: (1) FISCLOK — live personal finance manager on Google Play; (2) Project Tastory — our flagship culinary exploration and social recipe platform (MVP completed, funding phase); (3) Project DocCo — a clinical workflow and medical platform (development completed, client/research phase); (4) Project Continuum — an advanced project management suite for freelancers & coordinators (MVP testing); and (5) Ride On Watch (ROW) — a free, open-source Android app that sends Google Maps’ turn-by-turn directions to any smartwatch, plus a 3D garage for your motorcycle (version 1.0.0 finished).',
+      'Our portfolio includes: (1) FISCLOK — live personal finance manager on Google Play; (2) Project Tastory — our flagship culinary exploration and social recipe platform (MVP completed, funding phase); (3) Project DocCo — a clinical workflow and medical platform (built, now seeking clinic partners); (4) Project Continuum — an advanced project management suite for freelancers & coordinators (MVP testing); and (5) Ride On Watch (ROW) — a free Android app (open-source release coming soon) that sends Google Maps’ turn-by-turn directions to any smartwatch, plus a 3D garage for your motorcycle (version 1.0.0 finished).',
   },
   {
     question: 'Does FISCLOK collect my financial data or require cloud accounts?',
@@ -27,7 +27,7 @@ const faqs = [
   {
     question: 'Can you tell us more about DocCo and Continuum?',
     answer:
-      'DocCo is designed to streamline clinical documentation and diagnostic tracking between doctors and clinics; its core development is complete and it is currently undergoing field research and client stakeholder alignment. Continuum is an ultra-fast project orchestration suite tailored for freelancers and multi-project leads, currently undergoing private testing.',
+      'DocCo is designed to streamline clinical documentation and diagnostic tracking between doctors and clinics; its core development is complete and we are now talking to clinics to find our first partners. Continuum is an ultra-fast project orchestration suite tailored for freelancers and multi-project leads, currently undergoing private testing.',
   },
   {
     question: 'What is Ride On Watch (ROW)?',
